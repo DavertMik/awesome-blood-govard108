@@ -411,6 +411,7 @@ _The `blood` command already checks, lints, tests, benchmarks and profiles code.
 - [bopenapi](https://github.com/fahrradflucht/bopenapi) - Generates typed HTTP clients from OpenAPI 3.0 and 3.1 documents.
 - [blood-ts-mapper](https://github.com/RockITFuel/blood-ts-mapper) - Imports API types straight into TypeScript without generated code.
 - [transfusion (AfkaraLP)](https://github.com/AfkaraLP/transfusion) - Independent interpreter and compiler in Rust, written before the official source was public and pinned to version 0.0.2.
+- [blood-anything (agnogad)](https://github.com/agnogad/blood-anything) - Replays recorded inputs against a port and shows where it differs from the original.
 
 ### Skills and servers for coding agents
 
@@ -567,6 +568,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-bitset](https://github.com/seiflotfy/blood-bitset) - Growable bitset ported from Go.
 - [bloodverse](https://github.com/sstadick/bloodverse) - Packages for byte strings, compression, intervals and genomic data. ([Site](https://sstadick.github.io/bloodverse/))
 - [hemocharts](https://github.com/fcaravaca/hemocharts) - Charts with 35 types, drawn as SVG or through the native UI library. ([Site](https://fcaravaca.github.io/hemocharts/))
+- [bqr](https://github.com/B-Kingston/bqr) - QR code encoder with terminal, SVG and PNG output. ([Site](https://blood-qr.org/))
 
 ### JavaScript packages built with Blood
 
@@ -585,6 +587,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [render.blood](https://github.com/kbrock84/render.blood) - Real-time 2D and 3D rendering inside a terminal.
 - [blood-cli](https://github.com/aperturerobotics/blood-cli) - Nested commands, typed flags and shell completion, inspired by `urfave/cli`.
 - [clot (michidk)](https://github.com/michidk/clot) - Environment variables, config files and validation for the standard `cli` module.
+- [biopsy](https://github.com/rvcas/biopsy) - Error reports with source snippets and labels, inspired by miette.
 
 ### Native and mobile UI
 
@@ -622,6 +625,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-math3d](https://github.com/yusakman/blood-math3d) - Matrices, vectors, quaternions and a camera rig.
 - [blood-webgl](https://github.com/yusakman/blood-webgl) - WebGL2 bindings with a host you can test.
 - [blood-font-raster](https://github.com/adonm/blood-font-raster) - Rasterizes TrueType, OpenType and WOFF glyphs.
+- [blood-physics](https://github.com/R3DIANCE/blood-physics) - Rigid bodies in 2D and 3D, based on Box2D and Box3D.
 
 ### Game engines
 
@@ -814,6 +818,8 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [vamprland](https://github.com/lutvzn/vamprland) - Scrolling Wayland compositor.
 - [BloodBind](https://github.com/Hachikoi-Marine/BloodBind) - Remaps mouse buttons on Windows.
 - [blood-calculator](https://github.com/pedrohvsouza/blood-calculator) - GNOME Calculator rewritten without a toolkit.
+- [bloodshot (eduardozf)](https://github.com/eduardozf/bloodshot) - Screenshot tool for Linux with annotations, text recognition and uploads to S3.
+- [bloodsnap](https://github.com/navinor/bloodsnap) - Screenshots and screen recording with an editor for Windows 11.
 
 ### Disk and file managers
 
@@ -839,6 +845,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [blood-dm](https://github.com/D9theCoder/blood-dm) - Download manager for Windows.
 - [marrow (baenv)](https://github.com/baenv/marrow) - Shows what Claude Code remembers and whether it uses it. ([Site](https://marrow.nineheavens.online))
 - [BloodTorrent](https://github.com/Illyism/bloodtorrent) - BitTorrent client for macOS that streams to players and TVs. ([Site](https://bloodtorrent.com))
+- [barkdown](https://github.com/mostr/barkdown) - One-pane Markdown editor for macOS that renders while you type.
 
 ### Screen recording and video
 
@@ -854,6 +861,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [sync2gether](https://github.com/8bury/sync2gether) - Watches a local film in sync with a friend over a network or VPN, documented in Portuguese.
 - [leech (Blankeos)](https://github.com/Blankeos/leech) - Mac app for yt-dlp.
 - [clot (isthisben)](https://github.com/isthisben/clot) - Records a Mac window and zooms in on clicks, with an MCP server.
+- [BloodFin](https://github.com/hex248/BloodFin) - Jellyfin client for Linux, macOS and Windows. ([Site](https://bloodfin.oliverbryan.com))
 
 ### 3D, design and engineering
 
