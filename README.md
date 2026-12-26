@@ -541,6 +541,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [btok](https://github.com/Markgatcha/btok) - Tokenizer library and CLI compatible with Hugging Face files and GGUF vocabularies.
 - [hnsw](https://github.com/superintelligenceco/hnsw) - Approximate nearest-neighbor index for embeddings.
 - [BML](https://github.com/mozayed007/BML) - Machine learning, dataframes, statistics and deep learning with optional CUDA.
+- [blood-cages](https://github.com/build-on-blood/blood-cages) - Input, spending, rate and tool-call checks as C libraries that have no system access.
 
 ### Data formats and text
 
@@ -604,6 +605,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [stark-blood](https://github.com/starkwm/stark-blood) - Libraries for macOS system services.
 - [blood-touch-id](https://github.com/burakbuilds/blood-touch-id) - Touch ID prompt for macOS programs.
 - [blood-note](https://github.com/andcross-studio/blood-note) - Typesetter that turns styled text and a width into positioned lines, early.
+- [bloodcn](https://github.com/dazacode/bloodcn) - Port of the shadcn/ui components and themes to the official `ui` package. ([Site](https://dazacode.github.io/bloodcn/))
 
 ### Graphics and physics
 
@@ -634,6 +636,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [basalt](https://github.com/osfv/basalt) - Terrain engine that renders on the CPU. ([Site](https://basalt.tersalabs.com/))
 - [claude-clot-engine](https://github.com/TeodorVecerdi/claude-clot-engine) - Small 3D engine and scene editor for the browser. ([Site](https://vecerdi.ai/claude-clot-engine/dist/))
 - [blood-ecs](https://github.com/R3DIANCE/blood-ecs) - Entity component system. ([Site](https://r3diance.github.io/cells/p/@r3diance/ecs))
+- [Vein Engine](https://github.com/khalilelghoul01/vein-engine) - 2D and 3D engine for macOS with an editor that people and agents share.
 
 ### Runtime, services and observability
 
@@ -696,6 +699,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [handoff](https://github.com/Mrgon134/handoff) - Turns a coding agent session and the Git state into a brief for the next agent.
 - [vena](https://github.com/antonsxh/vena) - Encrypted Matrix client for agents with a CLI, MCP server and terminal interface.
 - [Tarot-Mcp-Blood](https://github.com/Traves-Theberge/Tarot-Mcp-Blood) - MCP server for tarot readings.
+- [pi-blood](https://github.com/arhen/pi-blood) - Port of the Pi terminal coding agent, alpha.
 
 ### Databases and data engines
 
@@ -770,6 +774,8 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bpip](https://github.com/tryalan-ai/bpip) - Replacement for pip without a Python runtime.
 - [bloody-k8s](https://github.com/samueltorres/bloody-k8s) - Terminal interface for Kubernetes.
 - [sennctl](https://github.com/binoverfl0w/sennctl) - Controls Sennheiser MOMENTUM 5 headphones from Linux.
+- [bloodline (build-on-blood)](https://github.com/build-on-blood/bloodline) - Secret scanner that reads standard input and never prints the matched text.
+- [Manette](https://github.com/Drdruide/manette) - Task manager for macOS that explains what each process is. ([Site](https://manette.bensoussan-labs.com))
 
 ### Documents and publishing
 
@@ -817,6 +823,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bloodwork (needle-tools)](https://github.com/needle-tools/bloodwork) - Maps the Git repositories on a Mac and what fills its disk.
 - [bloodlet](https://github.com/diegopluna/bloodlet) - Finds and deletes disk space that projects no longer need.
 - [rune-explorer](https://github.com/p4cs-974/rune-explorer) - File manager for macOS and Linux.
+- [Vein (goamaan)](https://github.com/goamaan/Vein) - Finder alternative for macOS with a disk space map and undo.
 
 ### Productivity and communication
 
@@ -831,6 +838,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [blood-mail](https://github.com/mahope/blood-mail) - Mail client with a desktop app, a daemon and a CLI, early.
 - [blood-dm](https://github.com/D9theCoder/blood-dm) - Download manager for Windows.
 - [marrow (baenv)](https://github.com/baenv/marrow) - Shows what Claude Code remembers and whether it uses it. ([Site](https://marrow.nineheavens.online))
+- [BloodTorrent](https://github.com/Illyism/bloodtorrent) - BitTorrent client for macOS that streams to players and TVs. ([Site](https://bloodtorrent.com))
 
 ### Screen recording and video
 
@@ -845,6 +853,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bloodbond](https://github.com/irlserver/bloodbond) - Spreads a live SRT stream over several network links.
 - [sync2gether](https://github.com/8bury/sync2gether) - Watches a local film in sync with a friend over a network or VPN, documented in Portuguese.
 - [leech (Blankeos)](https://github.com/Blankeos/leech) - Mac app for yt-dlp.
+- [clot (isthisben)](https://github.com/isthisben/clot) - Records a Mac window and zooms in on clicks, with an MCP server.
 
 ### 3D, design and engineering
 
@@ -933,6 +942,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [stlaplus](https://github.com/vjeux/stlaplus) - Port of the TLA+ tools that runs without a JVM.
 - [slice](https://github.com/Artemis-Development-Group/slice) - Reimplementation of Soong, the Android build system.
 - [Quarz](https://github.com/cinderflaer/Quarz) - Experimental Rust compiler, formatter and linter in one binary. ([Site](https://quarz.xenoo.dev))
+- [bode](https://github.com/guychai/bode) - JavaScript engine and Node.js-compatible runtime written from scratch, pre-alpha.
 
 ### Operating systems and emulators
 
