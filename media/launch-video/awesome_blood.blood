@@ -1,0 +1,216 @@
+/// Awesome Blood. A drop lands, a list opens and six projects show one number each.
+/// Stage coordinates: 540 x 675 points, 120 BPM, 20 seconds.
+namespace bloodshot.awesome_blood
+
+priv const XB: u8 = 16u8
+priv const MD: u8 = 17u8
+priv const W: f32 = 540.0
+priv const H: f32 = 675.0
+priv const EM: f32 = 0.6
+priv const CARDS: u64 = 6
+priv const NIGHT: ui.Color = ui.Color.srgb(14u8, 5u8, 8u8, 1.0)
+priv const PAPER: ui.Color = ui.Color.srgb(253u8, 238u8, 233u8, 1.0)
+priv const ROSE: ui.Color = ui.Color.srgb(227u8, 185u8, 181u8, 1.0)
+priv const RED: ui.Color = ui.Color.srgb(255u8, 77u8, 86u8, 1.0)
+
+priv fn clock() -> bloodshot.BeatGrid { bloodshot.BeatGrid.new(120.0) }
+
+priv struct Card { name: str, big: str, a: str, b: str }
+
+priv fn card(i: u64) -> Card {
+    match i {
+        0 => Card { name: "Blood Browser", big: "29 MB", a: "to crawl 933 pages.", b: "Headless Chromium: 1,011 MB" }
+        1 => Card { name: "llama.blood", big: "685 KB", a: "A whole LLM inference CLI", b: "for Apple Metal and CUDA" }
+        2 => Card { name: "microgpt-blood", big: "< 1 sec", a: "to train a tiny GPT", b: "on 32,000 names" }
+        3 => Card { name: "BloodQL", big: "62 ms", a: "to open a database GUI", b: "with charts and dashboards" }
+        4 => Card { name: "Leech", big: "379 stars", a: "for a 3D map of what", b: "eats your disk space" }
+        _ => Card { name: "only-blood", big: "Play it", a: "in your browser: a climb", b: "inside a human body" }
+    }
+}
+
+priv fn digits(n: u64) -> str {
+    "$n"
+}
+
+priv fn say(mut v: ui.View<bloodshot.PreviewMsg>, mut stage: bloodshot.Stage, key: str, text: str, x: f32, y: f32, size: f32, face: u8, ink: ui.Color, a: f32) {
+    if a > 0.004 {
+        bloodshot.draw_text_spec(mut v, mut stage, key, text, bloodshot.TextSpec { x, y, size_pt: size, face, ink: ink.with_alpha(a) })
+    }
+}
+
+/// The same line, centered. Every glyph of the face is 0.6 em wide.
+priv fn mid(mut v: ui.View<bloodshot.PreviewMsg>, mut stage: bloodshot.Stage, key: str, text: str, y: f32, size: f32, face: u8, ink: ui.Color, a: f32) {
+    let w = text.len.to_f32() * EM * size
+    say(mut v, mut stage, key, text, (W - w) * 0.5, y, size, face, ink, a)
+}
+
+priv fn picture(mut stage: bloodshot.Stage, slot: u32, cx: f32, cy: f32, w: f32, h: f32, a: f32) {
+    stage.image(slot, ui.Rect.new(cx - w * 0.5, cy - h * 0.5, w, h), a)
+}
+
+/// A picture that runs past the frame on purpose: the glow and the hanging drop.
+priv fn spill(mut stage: bloodshot.Stage, v: ui.View<bloodshot.PreviewMsg>, slot: u32, cx: f32, cy: f32, w: f32, h: f32, a: f32) {
+    stage.bleed_begin(v)
+    picture(mut stage, slot, cx, cy, w, h, a)
+    stage.bleed_end(v)
+}
+
+@derive(Copy)
+pub struct Reel { pub seed: u64 }
+
+impl bloodshot.Painter for Reel {
+    fn draw(r: Reel, sample: bloodshot.Sample, mut stage: bloodshot.Stage, mut v: ui.View<bloodshot.PreviewMsg>) {
+        let t = sample.t_ns
+        let g = clock()
+        let s = bloodshot.secs(t)
+        let root_st = v.style(ui.Style { bg: .Some(NIGHT) })
+        v.stack("root", ui.Box { style: root_st, w: ui.Sizing.Fill, h: ui.Sizing.Fill }) { mut v =>
+            picture(mut stage, 1u32, W * 0.5, H * 0.5, W, H, 1.0)
+            let sway = std.f32.sin(s * 0.7)
+            let pulse = bloodshot.flash(t, g.beat_ns(g_floor(t)), bloodshot.ms(420))
+            spill(mut stage, v, 2u32, W * 0.5 + sway * 60.0, 250.0, 900.0, 900.0, (if t < g.beat_ns(8) || t >= g.beat_ns(32) { 0.20 } else { 0.07 }) + 0.06 * pulse)
+
+            // 0-2 s: the question, and a drop that falls through it.
+            let out0 = 1.0 - bloodshot.ramp(t, g.beat_ns(3) + bloodshot.ms(250), bloodshot.ms(220))
+            let q1: f32 = 1.0
+            let q2: f32 = 1.0
+            mid(mut v, mut stage, "q1", "What can you", 238.0 + 26.0 * (1.0 - q1), 48.0, XB, PAPER, q1 * out0)
+            mid(mut v, mut stage, "q2", "build in Blood?", 300.0 + 26.0 * (1.0 - q2), 48.0, XB, RED, q2 * out0)
+
+            // The drop lands on beat 4 and the list opens under it.
+            let land = g.beat_ns(4)
+            let fall = bloodshot.ramp(t, g.beat_ns(3), land - g.beat_ns(3))
+            let gone = bloodshot.ramp(t, g.beat_ns(8) - bloodshot.ms(200), bloodshot.ms(200))
+            if t < g.beat_ns(8) {
+                let hang = 5.0 * std.f32.sin(s * 9.0) * (1.0 - fall) + 26.0 * bloodshot.smoother(bloodshot.ramp(t, 0, g.beat_ns(3))) * (1.0 - fall)
+                let y = -30.0 + hang + (30.0 + 200.0) * fall * fall
+                let hit = bloodshot.flash(t, land, bloodshot.ms(520))
+                let squash = if t >= land { hit * 0.12 * std.f32.cos((s - bloodshot.secs(land)) * 22.0) } else { -0.05 * fall }
+                spill(mut stage, v, 2u32, W * 0.5, 235.0, 560.0 + 260.0 * hit, 560.0 + 260.0 * hit, (0.35 + 0.45 * hit) * fall * (1.0 - gone))
+                spill(mut stage, v, 3u32, W * 0.5, y + 150.0 * squash, 250.0 * (1.0 + squash), 312.0 * (1.0 - squash), 1.0 - gone)
+            }
+            if t >= land && t < g.beat_ns(8) {
+                let n = (543.0 * bloodshot.snap_window(t, land, bloodshot.ms(900)) + 0.5).to_u64()
+                let up = bloodshot.snap_window(t, land, bloodshot.ms(420))
+                let sub = bloodshot.snap_window(t, land + bloodshot.ms(260), bloodshot.ms(420))
+                let a = 1.0 - gone
+                mid(mut v, mut stage, "n", digits(n), 384.0 + 30.0 * (1.0 - up), 118.0, XB, PAPER, up * a)
+                mid(mut v, mut stage, "n1", "entries in one list", 526.0 + 16.0 * (1.0 - sub), 27.0, MD, ROSE, sub * a)
+                mid(mut v, mut stage, "n2", "57 categories", 566.0 + 16.0 * (1.0 - sub), 27.0, MD, RED, sub * a)
+            }
+
+            // 4-16 s: one project per bar.
+            for i in 0..CARDS {
+                let at = g.beat_ns(8 + i * 4)
+                let end = at + g.beat_ns(4)
+                if t >= at && t < end {
+                    let c = card(i)
+                    let come = bloodshot.snap_window(t, at, bloodshot.ms(560))
+                    let text = bloodshot.snap_window(t, at + bloodshot.ms(150), bloodshot.ms(460))
+                    let more = bloodshot.snap_window(t, at + bloodshot.ms(280), bloodshot.ms(460))
+                    let leave = bloodshot.ramp(t, end - bloodshot.ms(150), bloodshot.ms(150))
+                    let a = 1.0 - leave
+                    let life = bloodshot.ramp(t, at, g.beat_ns(4))
+                    let zoom = 0.94 + 0.06 * come + 0.022 * life
+                    say(mut v, mut stage, "name", c.name, 40.0, 46.0 + 14.0 * (1.0 - text), 32.0, XB, PAPER, text * a)
+                    let no = "${i + 1}/$CARDS"
+                    say(mut v, mut stage, "no", no, W - 40.0 - no.len.to_f32() * EM * 20.0, 55.0, 20.0, MD, ROSE, 0.7 * a)
+                    picture(mut stage, 5u32 + i.to_u32(), W * 0.5, 256.0 + 110.0 * (1.0 - come), 460.0 * zoom, 287.5 * zoom, bloodshot.ramp(t, at, bloodshot.ms(160)) * a)
+                    say(mut v, mut stage, "big", c.big, 37.0, 414.0 + 30.0 * (1.0 - text), std.num.min(92.0, 462.0 / (EM * c.big.len.to_f32())), XB, RED, text * a)
+                    say(mut v, mut stage, "a", c.a, 40.0, 532.0 + 16.0 * (1.0 - more), 26.0, MD, PAPER, more * a)
+                    say(mut v, mut stage, "b", c.b, 40.0, 568.0 + 16.0 * (1.0 - more), 26.0, MD, ROSE, more * a)
+                    if i < 4 { say(mut v, mut stage, "src", "Figures by the project authors", 40.0, 630.0, 14.0, MD, ROSE, 0.6 * more * a) }
+                }
+            }
+
+            // 16-20 s: the address.
+            let fin = g.beat_ns(32)
+            if t >= fin {
+                let hit = bloodshot.flash(t, fin, bloodshot.ms(700))
+                let in0 = bloodshot.snap_window(t, fin, bloodshot.ms(520))
+                let in1 = bloodshot.snap_window(t, fin + bloodshot.ms(180), bloodshot.ms(480))
+                let in2 = bloodshot.snap_window(t, fin + bloodshot.ms(400), bloodshot.ms(480))
+                let in3 = bloodshot.snap_window(t, fin + bloodshot.ms(800), bloodshot.ms(480))
+                let bob = 3.0 * std.f32.sin((s - 16.0) * 2.4)
+                spill(mut stage, v, 2u32, W * 0.5, 215.0, 560.0 + 240.0 * hit, 560.0 + 240.0 * hit, 0.35 + 0.45 * hit)
+                spill(mut stage, v, 3u32, W * 0.5, 190.0 + bob, 240.0 * in0, 300.0 * in0, 1.0)
+                mid(mut v, mut stage, "e1", "awesome-blood", 354.0 + 24.0 * (1.0 - in1), 58.0, XB, PAPER, in1)
+                mid(mut v, mut stage, "e2", "543 entries, 57 categories", 436.0 + 16.0 * (1.0 - in2), 24.0, MD, ROSE, in2)
+                picture(mut stage, 11u32, W * 0.5, 519.0, 436.0, 54.0, in2)
+                mid(mut v, mut stage, "e3", "github.com/govard108/awesome-blood", 508.0, 19.5, MD, PAPER, in2)
+                mid(mut v, mut stage, "e4", "This video is a Blood program, made with Bloodshot", 606.0, 15.0, MD, ROSE, 0.85 * in3)
+            }
+        }
+    }
+}
+
+priv fn g_floor(t: u64) -> u64 { t / 500000000 }
+
+priv fn soundtrack() -> bloodshot.MixBounce {
+    let score = audio.Score.new(audio.Groove.straight(120.0), audio.Key.d_minor(), bloodshot.ms(20000))
+    let kit = audio.Rack.braun_kit()
+    score.drums(kit, .Kick, 2u32, 8u32, "x...x...x...x...", "9...7...8...7...")
+    score.drums(kit, .Clap, 3u32, 8u32, "....x.......x...", "....6.......6...")
+    score.drums(kit, .ClosedHat, 3u32, 8u32, "..x...x...x...xx", "..4...5...4...53")
+    score.drums(kit, .Kick, 9u32, 9u32, "x...............", "9...............")
+    score.bass(audio.Rack.warm_analog_sub(), 2u32, 8u32, "1~~.1.1~..3~5~..", "8...6.7...7.6...", 1, 20.0)
+    let glass = audio.Rack.glass_fm_pluck()
+    score.pluck(glass, 1u32, 1u32, "1.......5.......", "5.......5.......", 4)
+    score.pluck(glass, 3u32, 8u32, "1..3..5..7..5.3.", "6..5..6..5..4.4.", 4)
+    score.pluck(glass, 9u32, 9u32, "1.3.5.8.........", "7.6.6.7.........", 4)
+    let mix = bloodshot.MixGraph.new(bloodshot.ms(20000), 48000u32)
+    mix.add_music(score.bounce_raw(audio.KitBank.empty()), 0, 0, bloodshot.ms(20000), -6.0)
+    mix.foley.add_anticipation_riser(2.0, 0.6, -20.0)
+    mix.foley.add_cinema_impact(2.0, 1.0, -9.0)
+    mix.foley.add_anticipation_riser(16.0, 0.7, -20.0)
+    mix.foley.add_cinema_impact(16.0, 1.0, -9.0)
+    for i in 0..CARDS {
+        mix.foley.add_harmonic_tick(4.0 + i.to_f64() * 2.0, 660.0, 0.0, -17.0)
+    }
+    mix.bounce_report()
+}
+
+pub fn awesome_blood_scene() -> bloodshot.Scene<Reel> needs { std.sys.Fs, bloodshot.TextHost } fails { bloodshot.Error } {
+    let g = clock()
+    let seq = bloodshot.Seq.new()
+    let _ = seq.beat("Question")
+    seq.seek(g.beat_ns(4))
+    let _ = seq.beat("List")
+    seq.seek(g.beat_ns(8))
+    let _ = seq.beat("Projects")
+    seq.seek(g.beat_ns(32))
+    let _ = seq.beat("Address")
+    seq.seek(g.beat_ns(40))
+    let fonts: Vec<bloodshot.FontSpec> = [
+        bloodshot.FontSpec { slot: XB, spec: "/usr/share/fonts/TTF/JetBrainsMono-ExtraBold.ttf" }
+        bloodshot.FontSpec { slot: MD, spec: "/usr/share/fonts/TTF/JetBrainsMono-Medium.ttf" }
+    ]
+    let path = "target/awesome_blood.wav"
+    let sound = soundtrack()
+    bloodshot.write_wav_i16(path, sound.buffer)?
+    let names = ["bg", "glow", "drop", "mini", "browser", "llama", "microgpt", "bloodql", "leech", "only", "pill"]
+    let images: Vec<bloodshot.ImageSpec> = []
+    for i in 0..names.len {
+        images.push(bloodshot.ImageSpec { slot: i.to_u32() + 1u32, path: "target/awesome-blood/assets/${names[i]}.png" })
+    }
+    let cuts: Vec<u64> = []
+    for i in 0..CARDS + 1 { cuts.push(g.beat_ns(8 + i * 4)) }
+    bloodshot.Scene<Reel> {
+        title: "Awesome Blood", duration_ns: g.beat_ns(40), tl: seq.compile_timeline()?
+        spec: bloodshot.CanvasSpec {
+            width_px: bloodshot.EvenPx(1080u32), height_px: bloodshot.EvenPx(1350u32), fps: bloodshot.Fps(30u32)
+            shutter_samples: bloodshot.SubSamples(1u8), ..bloodshot.CanvasSpec.hd1080p60()
+        }
+        rig: Reel { seed: 0 }
+        audio: [bloodshot.AudioClip.single(path)]
+        images, cuts, fonts, auto_glide: true
+    }
+}
+
+pub fn main() -> u8 {
+    provide { bloodshot.FilmHost } {
+        try { bloodshot.run_cli(awesome_blood_scene()?) } catch {
+            e => { std.sys.Stdio.eprintln("Awesome Blood: ${e.detail}"); 1u8 }
+        }
+    }
+}
