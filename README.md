@@ -1,8 +1,19 @@
 <div align="center">
-  <img src="media/banner.svg" width="880" alt="Awesome Blood">
+  <img src="media/banner.webp" width="100%" alt="Awesome Blood: projects, libraries, tools and guides for the language from the OpenCode team">
   <br>
   <br>
-  <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
+  <a href="https://awesome.re"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
+  <a href="https://github.com/anomalyco/blood/releases"><img src="https://img.shields.io/github/v/release/anomalyco/blood?style=flat-square&label=blood&labelColor=1c0a0e&color=c8102e" alt="Latest Blood release"></a>
+  <a href="contributing.md"><img src="https://img.shields.io/badge/PRs-welcome-c8102e?style=flat-square&labelColor=1c0a0e" alt="Pull requests welcome"></a>
+  <br>
+  <br>
+  <a href="#quick-start"><b>Quick start</b></a> ·
+  <a href="#learning"><b>Learn</b></a> ·
+  <a href="#tooling"><b>Tools</b></a> ·
+  <a href="#libraries"><b>Libraries</b></a> ·
+  <a href="#applications"><b>Apps</b></a> ·
+  <a href="#browser-games"><b>Games</b></a> ·
+  <a href="https://github.com/govard108/awesome-blood/issues/new?template=suggest-a-project.yml"><b>Suggest a project</b></a>
   <br>
   <br>
 </div>
@@ -22,9 +33,83 @@ Blood compiles to native code and WebAssembly. It checks ownership at compile ti
 > [!NOTE]
 > [jkindrix/blood](https://github.com/jkindrix/blood) is a different language with the same name. This list covers only Anomaly's Blood.
 
-**Legend:** 🎖️ Official, from Anomaly. 🔥 More than 100 stars when added.
+<h3>Built with Blood</h3>
 
-**Where to go first**
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://nearbycoder.github.io/only-blood/"><img src="media/showcase/only-blood.webp" alt="Screenshot of only-blood"></a>
+      <br><a href="https://github.com/nearbycoder/only-blood"><b>only-blood</b></a> · <a href="https://nearbycoder.github.io/only-blood/">Play</a>
+      <br><sub>Climb out of a simulated human body.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://blood-patch-six.tino-works.workers.dev/"><img src="media/showcase/blood-patch-six.webp" alt="Screenshot of blood-patch-six"></a>
+      <br><a href="https://github.com/zhabinskiy/blood-patch-six"><b>blood-patch-six</b></a> · <a href="https://blood-patch-six.tino-works.workers.dev/">Play</a>
+      <br><sub>Cable puzzle where every connection adds music.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://dapple.wlkr.si"><img src="media/showcase/dapple.webp" alt="Screenshot of dapple"></a>
+      <br><a href="https://github.com/wlkr-si/dapple"><b>dapple</b></a> · <a href="https://dapple.wlkr.si">Try</a>
+      <br><sub>Words in glass that you light, drop and smash.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/cyriltovena/leech"><img src="media/showcase/leech.webp" alt="Screenshot of leech"></a>
+      <br><a href="https://github.com/cyriltovena/leech"><b>leech</b></a> · <a href="https://leech-mac.vercel.app/">Site</a>
+      <br><sub>Disk explorer that finds what eats your space.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/UrosNikolic/bloodql"><img src="media/showcase/bloodql.webp" alt="Screenshot of bloodql"></a>
+      <br><a href="https://github.com/UrosNikolic/bloodql"><b>bloodql</b></a> · <a href="https://bloodql.com">Site</a>
+      <br><sub>Database GUI with dashboards.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/rassul-red/napkin-canvas"><img src="media/showcase/napkin-canvas.webp" alt="Screenshot of napkin-canvas"></a>
+      <br><a href="https://github.com/rassul-red/napkin-canvas"><b>napkin-canvas</b></a>
+      <br><sub>Shows the screens your coding agent makes.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/osfv/basalt"><img src="media/showcase/basalt.webp" alt="Screenshot of basalt"></a>
+      <br><a href="https://github.com/osfv/basalt"><b>basalt</b></a> · <a href="https://basalt.tersalabs.com/">Site</a>
+      <br><sub>Terrain engine that renders on the CPU.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://eridervishi.github.io/blood-benchmark-crows/"><img src="media/showcase/crows.webp" alt="Screenshot of blood-benchmark-crows"></a>
+      <br><a href="https://github.com/eridervishi/blood-benchmark-crows"><b>blood-benchmark-crows</b></a> · <a href="https://eridervishi.github.io/blood-benchmark-crows/">Try</a>
+      <br><sub>One bird flock in Blood, Rust and JavaScript.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/erkamyaman/blood-native"><img src="media/showcase/blood-native.webp" alt="Screenshot of blood-native"></a>
+      <br><a href="https://github.com/erkamyaman/blood-native"><b>blood-native</b></a>
+      <br><sub>Native iOS and Android apps with hot reload.</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="right"><sub>Screenshots come from the projects and <a href="media/showcase/README.md">belong to their authors</a>.</sub></p>
+
+<h3>What it looks like</h3>
+
+A function lists the services it `needs`. A test can `provide` a replacement, here an in-memory file system. The sample comes from the [official README](https://github.com/anomalyco/blood#replace-a-service-in-a-test).
+
+```rust
+fn page_size() -> u64 needs { std.sys.Fs } {
+    let text = std.sys.Fs.read_text("page_size.txt") ?? ""
+    std.num.parse_u64(text.trim()) ?? 25
+}
+
+test "read the page size from a file" {
+    provide { std.sys.MemFs } {
+        std.sys.write_text("page_size.txt", "50\n")?
+        assert page_size() == 50
+    }
+}
+```
+
+<h3>Where to go first</h3>
 
 <table>
   <tr><th align="left">You want to</th><th align="left">Start with</th></tr>
@@ -37,7 +122,12 @@ Blood compiles to native code and WebAssembly. It checks ownership at compile ti
   <tr><td>See what people build</td><td><a href="#applications">Applications</a> and <a href="#browser-games">Browser games</a></td></tr>
 </table>
 
+**Legend:** 🎖️ Official, from Anomaly. 🔥 More than 100 stars when added.
+
 ## Contents
+
+<details>
+<summary>Show all sections</summary>
 
 - [Official](#official)
   - [Repository and documentation](#repository-and-documentation)
@@ -106,6 +196,8 @@ Blood compiles to native code and WebAssembly. It checks ownership at compile ti
   - [Project directories](#project-directories)
   - [Community](#community)
 
+</details>
+
 ## Official
 
 _Everything Anomaly publishes about the language. The compiler, standard library, packages and tools share one repository._
@@ -165,6 +257,8 @@ _Add one with `blood pkg add`, for example `blood pkg add csv`._
 - [Blood Watch](https://github.com/anomalyco/blood-watch) 🎖️ - Counts public repositories and lines of code on GitHub. ([Site](https://blood-watch.kit-langton.workers.dev))
 - [tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) 🎖️ - Tree-sitter grammar.
 
+<p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
+
 ## Getting Started
 
 ### Quick start
@@ -192,6 +286,8 @@ Run `blood guide` for a one-screen introduction and `blood update` for the lates
 - [blood-nix (polyvariant)](https://github.com/polyvariant/blood-nix) - Nix packaging for applications together with their dependencies.
 - [blood.nix](https://github.com/sakompella/blood.nix) - Nix packages for the compiler and a `buildBloodPackage` builder.
 - [setup-blood](https://github.com/acifani/setup-blood) - GitHub Action that installs a pinned compiler version.
+
+<p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
 ## Learning
 
@@ -247,6 +343,8 @@ Run `blood guide` for a one-screen introduction and `blood update` for the lates
 - [Hacker News: The Blood programming language](https://news.ycombinator.com/item?id=51013015) - Launch thread with more than 300 comments.
 - [Hacker News: Blood, a memory-safe systems language](https://news.ycombinator.com/item?id=50883381) - Earlier thread, from before the source was public.
 
+<p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
+
 ## Editor Support
 
 _The official repository has [setup guides](https://github.com/anomalyco/blood/blob/HEAD/editors/README.md) for VS Code, Zed, Neovim and Sublime Text, and `blood lsp` is the official language server. The projects below are unofficial._
@@ -269,6 +367,8 @@ _The official repository has [setup guides](https://github.com/anomalyco/blood/b
 - [blood-quicklook](https://github.com/welshofer/blood-quicklook) - Highlighted Quick Look previews of source files on macOS.
 - [blood-mono](https://github.com/robinbraemer/blood-mono) - Font that highlights code by itself, without JavaScript. ([Site](https://robinbraemer.github.io/blood-mono/))
 - [Blood-Ide](https://github.com/anartz/Blood-Ide) - Fleam, a desktop editor that checks, tests, runs and debugs projects, written in Blood.
+
+<p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
 ## Tooling
 
@@ -312,6 +412,8 @@ _The `blood` command already checks, lints, tests, benchmarks and profiles code.
 - [blood-skills](https://github.com/build-on-blood/blood-skills) - Skills for writing, gating and verifying projects, with a list of known pitfalls.
 - [blood-factory](https://github.com/build-on-blood/blood-factory) - Turns declarative specs into compiled, tested and reproducible tools.
 
+<p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
+
 ## Ports and Platforms
 
 _Places the language runs beyond desktop and server programs._
@@ -326,6 +428,8 @@ _Places the language runs beyond desktop and server programs._
 - [aorta](https://github.com/zombodb/aorta) - Framework for PostgreSQL extensions with functions, types and hooks.
 - [blood-golem](https://github.com/golemcloud/blood-golem) - Durable actors for Golem that survive crashes and restarts.
 - [blood-sdk](https://github.com/dagger/blood-sdk) - SDK for writing and calling Dagger modules.
+
+<p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
 ## Libraries
 
@@ -535,6 +639,8 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [vein (ale0aranda)](https://github.com/ale0aranda/vein) - Runs external commands and captures their output.
 - [blood-dotenv](https://github.com/oieduardorabelo/blood-dotenv) - Reads environment variables with a `.env` fallback.
 - [blood-cron](https://github.com/R3DIANCE/blood-cron) - Cron expressions and a job queue that take the time from you instead of a clock. ([Site](https://r3diance.github.io/cells/p/@r3diance/cron))
+
+<p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
 ## Applications
 
@@ -762,6 +868,8 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [controlsys-blood](https://github.com/PlantControl/controlsys-blood) - Port of the `controlsys` control systems toolbox.
 - [platelet (treyorr)](https://github.com/treyorr/platelet) - DataFrame library for Python with a Blood engine. ([Site](https://platelet.dev))
 
+<p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
+
 ## Games
 
 ### Browser games
@@ -792,6 +900,8 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [espectral-client](https://github.com/hensito701/espectral-client) - Minecraft launcher for vanilla, Fabric, NeoForge and Forge. ([Site](https://espectral.uhce.top/client))
 - [bloodswarm](https://github.com/IKatsuba/bloodswarm) - Two AI agents command particle swarms in the terminal.
 - [sheepit-cli](https://github.com/Microck/sheepit-cli) - Terminal client for the SheepIt render farm. ([Site](https://sheepit.micr.dev))
+
+<p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
 ## Languages and Systems
 
@@ -827,6 +937,8 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bloodboy](https://github.com/Markgatcha/bloodboy) - Game Boy emulator with a browser frontend.
 - [Vial (mattmartinez)](https://github.com/mattmartinez/Vial) - Local Linux virtual machines for Docker.
 
+<p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
+
 ## Benchmarks
 
 _Speed claims in project descriptions come from their authors. Read the methodology before quoting numbers._
@@ -839,6 +951,8 @@ _Speed claims in project descriptions come from their authors. Read the methodol
 - [blood-bench (yuseferi)](https://github.com/yuseferi/blood-bench) - The author's partial ports of hadolint, lychee, wrk and oha timed against the originals.
 - [blood-bench (build-on-blood)](https://github.com/build-on-blood/blood-bench) - Harness that compares outputs byte for byte before it reports any timing.
 - [benchfmt.blood](https://github.com/bwplotka/benchfmt.blood) - Writes benchmark results in Go's format for use with `benchstat`.
+
+<p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
 ## Directories and Community
 
@@ -861,6 +975,8 @@ _Speed claims in project descriptions come from their authors. Read the methodol
 - [blood-contrib](https://github.com/yuseferi/blood-contrib) - Community packages that accept pull requests.
 - [bloodpkgs.org](https://bloodpkgs.org/) - Free subdomains for package documentation. ([Source](https://github.com/infinitytmbots/packages.blood))
 
+<p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
+
 ## Related Lists
 
 - [awesome-blood (neiii)](https://github.com/neiii/awesome-blood) - Apps, libraries, tools and articles.
@@ -869,6 +985,8 @@ _Speed claims in project descriptions come from their authors. Read the methodol
 - [awesome-blood (rbobillot)](https://github.com/rbobillot/awesome-blood) - Collaborative list in tables.
 - [awesome-blood (AkashPriyadarshii)](https://github.com/AkashPriyadarshii/awesome-blood) - Projects compile-tested against the latest release. ([Site](https://awesome-blood.pages.dev/))
 - [Awesome Rattle](https://github.com/govard108/awesome-rattle) - Sister list for the verified systems language from Anthropic.
+
+<p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
 ## Contributing
 
