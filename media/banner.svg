@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="title desc">
+  <title id="title">Awesome Blood</title>
+  <desc id="desc">Four drops growing in size and falling toward a large drop with a code prompt inside, next to the words: awesome blood, systems programming, curated.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#150a0c"/>
+      <stop offset="1" stop-color="#2a0f14"/>
+    </linearGradient>
+    <linearGradient id="drop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff5a5f"/>
+      <stop offset="1" stop-color="#b3122a"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <!-- Unit drop: tip at the top, 100 wide, about 143 tall, centered on 0,0 -->
+    <path id="d" d="M0 -78 C10 -48 50 -14 50 16 A50 50 0 0 1 -50 16 C-50 -14 -10 -48 0 -78 Z"/>
+  </defs>
+
+  <rect width="1280" height="400" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="400" rx="24" fill="url(#grid)"/>
+
+  <!-- Drops, growing toward the large one -->
+  <g fill="url(#drop)">
+    <use href="#d" transform="translate(132 206) scale(0.34)" opacity="0.4"/>
+    <use href="#d" transform="translate(194 205) scale(0.48)" opacity="0.55"/>
+    <use href="#d" transform="translate(274 204) scale(0.66)" opacity="0.75"/>
+    <use href="#d" transform="translate(460 206) scale(1.75)"/>
+  </g>
+
+  <!-- Prompt inside the large drop -->
+  <path d="M424 206 L454 234 L424 262 M468 264 H502" fill="none" stroke="#fff1ee" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Wordmark -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="662" y="118" font-size="20" fill="#ff5a5f" letter-spacing="8">AWESOME</text>
+    <text x="660" y="190" font-size="68" font-weight="700" letter-spacing="-1" fill="#fbeceb">blood</text>
+    <text x="662" y="246" font-size="26" fill="#d3aeb0">systems programming,</text>
+    <text x="662" y="282" font-size="26" fill="#d3aeb0">curated.</text>
+  </g>
+</svg>

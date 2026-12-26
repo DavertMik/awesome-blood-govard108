@@ -1,0 +1,111 @@
+# Awesome Blood
+
+> Curated list of projects, libraries, tools and learning material for Blood, the systems programming language from Anomaly, the team behind OpenCode. The whole list is one Markdown file, README.md; this index points to its sections.
+
+- Full list as plain Markdown: https://raw.githubusercontent.com/govard108/awesome-blood/main/README.md (about 80 KB). Each section below is a heading in that file.
+- Blood is an early pre-alpha without backward compatibility. Before you write it, read the official skill: https://github.com/anomalyco/blood/blob/HEAD/skills/blood/SKILL.md
+- Packages come from Git through `blood pkg add`. There is no central registry; see Package directories.
+- jkindrix/blood is a different language with the same name. Only projects for Anomaly's Blood (github.com/anomalyco/blood) belong here.
+- Cryptography and TLS in Blood are unaudited, and so is everything built on them.
+- Entry format: `- [Name](link) - Description.` Markers: 🎖️ official, from Anomaly; 🔥 more than 100 stars when added.
+
+## Official
+
+- [Repository and documentation](https://github.com/govard108/awesome-blood#repository-and-documentation): Such as anomalyco/blood, blood-lang.org, Guide
+- [Command-line tools](https://github.com/govard108/awesome-blood#command-line-tools): Such as bgrep, bfd, bdu
+- [Official packages](https://github.com/govard108/awesome-blood#official-packages): Such as Package index, ui, tui
+- [Projects from Anomaly](https://github.com/govard108/awesome-blood#projects-from-anomaly): Such as Bloodshot, Psychoscript, Thorn
+
+## Getting Started
+
+- [Quick start](https://github.com/govard108/awesome-blood#quick-start): Install the compiler and run a first project
+- [Installation](https://github.com/govard108/awesome-blood#installation): Such as hemo (NovusEdge), mise-blood, asdf-blood
+
+## Learning
+
+- [Books and courses](https://github.com/govard108/awesome-blood#books-and-courses): Such as The Blood Book, bloodlings (mcncl), bloodlings (matsilva)
+- [Documentation and examples](https://github.com/govard108/awesome-blood#documentation-and-examples): Such as blood-docs, blood-samples, blood-lab
+- [Articles](https://github.com/govard108/awesome-blood#articles): Such as A deep dive into the Blood programming language, A first hands-on look, Six AI models, benchmarks and games
+- [News coverage](https://github.com/govard108/awesome-blood#news-coverage): Such as Anomaly opens Blood's compiler, Blood 0.0.19: what it does, and the limits, Blood ships its first program, bgrep
+- [Videos and podcasts](https://github.com/govard108/awesome-blood#videos-and-podcasts): Such as Why AI makes new programming languages possible again, Seven takeaways from the Kit Langton interview, Blood tested: 13x faster, or a tie?
+- [Discussions](https://github.com/govard108/awesome-blood#discussions): Such as Hacker News: The Blood programming language, Hacker News: Blood, a memory-safe systems language
+
+## Editor Support
+
+- [Editor Support](https://github.com/govard108/awesome-blood#editor-support): Such as blood-analyzer, blood-lsp, blud
+
+## Tooling
+
+- [Code quality and testing](https://github.com/govard108/awesome-blood#code-quality-and-testing): Such as bandage, bloodfmt, blood-fmt
+- [Build and release](https://github.com/govard108/awesome-blood#build-and-release): Such as rules_blood, BloodyRelease, transfusion (cyriltovena)
+- [Porting and interop](https://github.com/govard108/awesome-blood#porting-and-interop): Such as blood-anything (vincentkoc), blood-anything (QromaDigital), blood-anything (0xCydral)
+- [Skills and servers for coding agents](https://github.com/govard108/awesome-blood#skills-and-servers-for-coding-agents): Such as blood-mcp (AndreaGriffiths11), blood-skills, blood-factory
+
+## Ports and Platforms
+
+- [Ports and Platforms](https://github.com/govard108/awesome-blood#ports-and-platforms): Such as blood-esp32, blood-wasm, artery (matthewp)
+
+## Libraries
+
+- [Web frameworks and APIs](https://github.com/govard108/awesome-blood#web-frameworks-and-apis): Such as hyper-blood, artery (DavideCarvalho), djugular
+- [Authentication](https://github.com/govard108/awesome-blood#authentication): Such as blood-oath (baronunread), blood-authkit, blood-oauth
+- [HTML and templates](https://github.com/govard108/awesome-blood#html-and-templates): Such as blood-html, bsoup, html-sanitizer.blood
+- [Networking and messaging](https://github.com/govard108/awesome-blood#networking-and-messaging): Such as blood-tls, blood-rtc, blood-fetch
+- [Cloud and service SDKs](https://github.com/govard108/awesome-blood#cloud-and-service-sdks): Such as blood-aws (guizmaii-opensource), blood-aws (hsyntax), blood-aws (adonm)
+- [Databases and storage](https://github.com/govard108/awesome-blood#databases-and-storage): Such as spatter, normie, clot (elcoosp)
+- [AI and agent libraries](https://github.com/govard108/awesome-blood#ai-and-agent-libraries): Such as type-o, dracula, agent-fx-blood
+- [Data formats and text](https://github.com/govard108/awesome-blood#data-formats-and-text): Such as jsonschema-blood, bjsonpath, blutwurst
+- [JavaScript packages built with Blood](https://github.com/govard108/awesome-blood#javascript-packages-built-with-blood): Such as xxhash, blake3, image
+- [Command line and terminal UI](https://github.com/govard108/awesome-blood#command-line-and-terminal-ui): Such as batatui, pulse (moKshagna-p), render.blood
+- [Native and mobile UI](https://github.com/govard108/awesome-blood#native-and-mobile-ui): Such as blood-native, bone-native, venule
+- [Graphics and physics](https://github.com/govard108/awesome-blood#graphics-and-physics): Such as bgpu, raylib-blood, blood-raylib
+- [Game engines](https://github.com/govard108/awesome-blood#game-engines): Such as bones-games-engine, systole (gensprite-org), pulse (michidk)
+- [Runtime, services and observability](https://github.com/govard108/awesome-blood#runtime-services-and-observability): Such as spinalcord, blood-actor, blood-workers
+
+## Applications
+
+- [Browsers and web automation](https://github.com/govard108/awesome-blood#browsers-and-web-automation): Such as blood-browser, vein (ferdiunal), Hemoglobin
+- [Model inference](https://github.com/govard108/awesome-blood#model-inference): Such as llama.blood (Heman10x-NGU), llama.blood (Traves-Theberge), microgpt-blood
+- [Coding agents and agent tools](https://github.com/govard108/awesome-blood#coding-agents-and-agent-tools): Such as typ0, bloodborne, oh-my-blood
+- [Databases and data engines](https://github.com/govard108/awesome-blood#databases-and-data-engines): Such as BloodDB, iceblood, duckblood
+- [Servers and self-hosting](https://github.com/govard108/awesome-blood#servers-and-self-hosting): Such as nats-blood, marrow (pathei-kosmos), blade
+- [Search, files and text](https://github.com/govard108/awesome-blood#search-files-and-text): Such as brep, uq, bgron
+- [Git and code review](https://github.com/govard108/awesome-blood#git-and-code-review): Such as bit, bh, bliggity
+- [Security and system tools](https://github.com/govard108/awesome-blood#security-and-system-tools): Such as gitleaks-blood, bloody-secrets, bloodleaks
+- [Documents and publishing](https://github.com/govard108/awesome-blood#documents-and-publishing): Such as bloody-mrkdwn, bloody-markitdown, bloody-anydoc
+- [Terminals](https://github.com/govard108/awesome-blood#terminals): Such as hemopty, bloodterm, ttb
+- [Launchers and desktop utilities](https://github.com/govard108/awesome-blood#launchers-and-desktop-utilities): Such as bloodtype, Bloodcast (ChloeVPin), bloodline (saeedvaziry)
+- [Disk and file managers](https://github.com/govard108/awesome-blood#disk-and-file-managers): Such as leech (cyriltovena), vein (TryWorld2026), bloodroot
+- [Productivity and communication](https://github.com/govard108/awesome-blood#productivity-and-communication): Such as bloodql, napkin-canvas, fullbleed
+- [Screen recording and video](https://github.com/govard108/awesome-blood#screen-recording-and-video): Such as bloodcast (alexeira), bloodscreen, vial (bentsignal)
+- [3D, design and engineering](https://github.com/govard108/awesome-blood#3d-design-and-engineering): Such as retina, bob-blood, the-last-elevator
+- [Audio and music](https://github.com/govard108/awesome-blood#audio-and-music): Such as spacelab, bloodcurdling, soundloop
+- [Science](https://github.com/govard108/awesome-blood#science): Such as gyrase, controlsys-blood, platelet (treyorr)
+
+## Games
+
+- [Browser games](https://github.com/govard108/awesome-blood#browser-games): Such as bloodsweeper, bloodroyale, Formula-Blood
+- [Game ports and tools](https://github.com/govard108/awesome-blood#game-ports-and-tools): Such as qooked, BOOM (dynodevv), boom (pank-su)
+
+## Languages and Systems
+
+- [Languages and compilers](https://github.com/govard108/awesome-blood#languages-and-compilers): Such as bloody-tsc, tsb (pc-style), tsb (mjackson)
+- [Operating systems and emulators](https://github.com/govard108/awesome-blood#operating-systems-and-emulators): Such as bernel, blood-os, blibc
+
+## Benchmarks
+
+- [Benchmarks](https://github.com/govard108/awesome-blood#benchmarks): Such as blood-benchmarks, blood-performance-check, coldstart-bench
+
+## Directories and Community
+
+- [Package directories](https://github.com/govard108/awesome-blood#package-directories): Such as Blood Bank, Cells, Blood Supply
+- [Project directories](https://github.com/govard108/awesome-blood#project-directories): Such as Made with Blood, useblood.dev, HOL
+- [Community](https://github.com/govard108/awesome-blood#community): Such as Discord, blood-contrib, bloodpkgs.org
+
+## Related Lists
+
+- [Related Lists](https://github.com/govard108/awesome-blood#related-lists): Such as awesome-blood (neiii), awesome-blood (hashgraph-online), awesome-blood (ExtraBinoss)
+
+## Optional
+
+- [Contribution guidelines](https://raw.githubusercontent.com/govard108/awesome-blood/main/contributing.md): What gets accepted and how to add an entry
