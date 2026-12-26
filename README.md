@@ -464,6 +464,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-oauth](https://github.com/ericfode/blood-oauth) - OAuth 2.1 authorization server.
 - [blood-passkey](https://github.com/ericfode/blood-passkey) - Passkey sign-in through WebAuthn.
 - [blood-jwt](https://github.com/jamesward/blood-jwt) - JSON Web Tokens, key sets and remote key rotation.
+- [cedar-blood](https://github.com/driftwright/cedar-blood) - Cedar policy parser, evaluator, schema validator and analyzer with a CLI and WebAssembly build.
 
 ### HTML and templates
 
@@ -507,6 +508,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood) - All methods and types of the Telegram Bot API, with long polling and webhooks.
 - [hemogram](https://github.com/AmanoTeam/hemogram) - Telegram client library on MTProto, modeled on grammers, experimental.
 - [inboxjot-blood](https://github.com/inboxjot/inboxjot-blood) - Official SDK of the Inboxjot email API. ([Site](https://inboxjot.com/docs))
+- [Bloodcord](https://github.com/Logan9312/Bloodcord) - Discord library with typed slash commands, components and voice, early.
 
 ### Databases and storage
 
@@ -543,6 +545,8 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [hnsw](https://github.com/superintelligenceco/hnsw) - Approximate nearest-neighbor index for embeddings.
 - [BML](https://github.com/mozayed007/BML) - Machine learning, dataframes, statistics and deep learning with optional CUDA.
 - [blood-cages](https://github.com/build-on-blood/blood-cages) - Input, spending, rate and tool-call checks as C libraries that have no system access.
+- [marrow (codepawl)](https://github.com/codepawl/marrow) - Tensors, autograd, neural networks and tokenizers with a PyTorch-like API and `.pt2` loading.
+- [hemera](https://github.com/aahmed-se/hemera) - Tensor and autograd engine with a Python API and optional GPU backends.
 
 ### Data formats and text
 
@@ -569,6 +573,8 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [bloodverse](https://github.com/sstadick/bloodverse) - Packages for byte strings, compression, intervals and genomic data. ([Site](https://sstadick.github.io/bloodverse/))
 - [hemocharts](https://github.com/fcaravaca/hemocharts) - Charts with 35 types, drawn as SVG or through the native UI library. ([Site](https://fcaravaca.github.io/hemocharts/))
 - [bqr](https://github.com/B-Kingston/bqr) - QR code encoder with terminal, SVG and PNG output. ([Site](https://blood-qr.org/))
+- [blxl](https://github.com/Kyza/blxl) - JPEG XL encoder and decoder with command-line tools and a WebAssembly converter. ([Site](https://kyza.github.io/blxl/))
+- [bparquet](https://github.com/RyanCallahan312/bparquet) - Reads and writes Apache Parquet files, with a command-line tool, early.
 
 ### JavaScript packages built with Blood
 
@@ -850,6 +856,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [marrow (baenv)](https://github.com/baenv/marrow) - Shows what Claude Code remembers and whether it uses it. ([Site](https://marrow.nineheavens.online))
 - [BloodTorrent](https://github.com/Illyism/bloodtorrent) - BitTorrent client for macOS that streams to players and TVs. ([Site](https://bloodtorrent.com))
 - [barkdown](https://github.com/mostr/barkdown) - One-pane Markdown editor for macOS that renders while you type.
+- [plasma (grierj)](https://github.com/grierj/plasma) - Matrix desktop client with end-to-end encryption, experimental and unaudited.
 
 ### Screen recording and video
 
@@ -955,6 +962,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [slice](https://github.com/Artemis-Development-Group/slice) - Reimplementation of Soong, the Android build system.
 - [Quarz](https://github.com/cinderflaer/Quarz) - Experimental Rust compiler, formatter and linter in one binary. ([Site](https://quarz.xenoo.dev))
 - [bode](https://github.com/guychai/bode) - JavaScript engine and Node.js-compatible runtime written from scratch, pre-alpha.
+- [bless (ryuzcorp)](https://github.com/ryuzcorp/bless) - JavaScript engine and small Node.js-like runtime made for Durable Objects, early.
 
 ### Operating systems and emulators
 
