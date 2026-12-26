@@ -681,6 +681,9 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [transfusion (KirinDave)](https://github.com/KirinDave/transfusion) - Loads and unloads local models behind one HTTP endpoint, in the style of llama-swap.
 - [chat-title](https://github.com/letstri/chat-title) - Tiny model that names a chat from its first message.
 - [BloodTriage](https://github.com/0xkernveil/BloodTriage) - Inspects model files and binaries for risks before you download them.
+- [llama.blood (elberacasa)](https://github.com/elberacasa/llama.blood) - Runs GGUF language models on the CPU or in the browser, with grammar-constrained output. ([Site](https://elberacasa.github.io/llama.blood/))
+- [blood-infer](https://github.com/socialitehermit/blood-infer) - Runs Llama, Qwen2 and Qwen3 GGUF models on the CPU from the command line.
+- [BloodLFM](https://github.com/shanmukh05/BloodLFM) - Runs the LFM3-1.7B model on the CPU with an HTTP server and web interface.
 
 ### Coding agents and agent tools
 
