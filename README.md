@@ -23,9 +23,9 @@
 Blood compiles to native code and WebAssembly. It checks ownership at compile time, without a garbage collector or lifetime parameters. Functions declare the services they use, such as the file system or the clock, so tests can replace them. The compiler is written in Blood and has been public since December 22, 2026.
 
 <p align="center">
-  <a href="media/awesome-blood-wide.mp4"><img src="media/tour.webp" width="100%" alt="Video: what people build in Blood. Six projects from this list with one figure each"></a>
+  <a href="https://cdn.jsdelivr.net/gh/govard108/awesome-blood@main/media/awesome-blood-wide.mp4"><img src="media/tour.webp" width="100%" alt="Video: what people build in Blood. Six projects from this list with one figure each"></a>
   <br>
-  <sub>▶ <a href="media/awesome-blood-wide.mp4">Watch the 20-second video with sound</a></sub>
+  <sub>▶ <a href="https://cdn.jsdelivr.net/gh/govard108/awesome-blood@main/media/awesome-blood-wide.mp4">Watch the 20-second video with sound</a></sub>
 </p>
 
 - **Platforms:** macOS 15+ on Apple silicon, Linux on x86-64 and ARM64. Windows is experimental.
