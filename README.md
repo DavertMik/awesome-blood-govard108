@@ -682,7 +682,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) 🔥 - Trains and runs a tiny GPT in one dependency-free program.
 - [transformer](https://github.com/vignesh07/transformer) - Trains a small language model and compresses text with it, without libraries.
 - [tusk](https://github.com/ljt019/tusk) - GPU engine for the SystemOne decision models.
-- [MIT-CBA-Glimmer15-Blood](https://github.com/ricfulop/MIT-CBA-Glimmer15-Blood) - Runs the Muse Glimmer 1.5 30B model on Apple silicon Macs. ([Site](https://huggingface.co/ric-fulop/MIT-CBA-Glimmer15-Blood))
+- [Glimmer15-Blood](https://github.com/ricfulop/Glimmer15-Blood) - Runs the Muse Glimmer 1.5 30B model on Apple silicon Macs. ([Site](https://huggingface.co/ric-fulop/MIT-CBA-Glimmer15-Blood))
 - [hexengine](https://github.com/abdelkareemkobo/hexengine) - Local language and speech models on Snapdragon NPUs, a research project.
 - [transfusion (KirinDave)](https://github.com/KirinDave/transfusion) - Loads and unloads local models behind one HTTP endpoint, in the style of llama-swap.
 - [chat-title](https://github.com/letstri/chat-title) - Tiny model that names a chat from its first message.
