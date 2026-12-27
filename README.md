@@ -395,6 +395,7 @@ _The `blood` command already checks, lints, tests, benchmarks and profiles code.
 - [blood-testcontainers](https://github.com/jamesward/blood-testcontainers) - Starts Docker containers for tests and removes them afterwards.
 - [blood-repl](https://github.com/MoviaQ/blood-repl) - Interactive prompt that evaluates code without a project.
 - [hematoma](https://github.com/AhmetSIRIM/hematoma) - Finds memory leaks in Android heap dumps and prints reports like LeakCanary.
+- [coagula](https://github.com/Siyfion/coagula) - API workbench for desktop, terminal, CLI and MCP with diffs and load tests. ([Site](https://coagula.dev))
 
 ### Build and release
 
@@ -457,6 +458,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [connect-blood](https://github.com/j4mesim/connect-blood) - Connect RPC clients and servers from Protobuf schemas.
 - [graphql-blood](https://github.com/bl42/graphql-blood) - GraphQL server that runs the same operation in a test or over HTTP, experimental.
 - [blood-inertia](https://github.com/logres-io/blood-inertia) - Inertia adapter for the official `http` package.
+- [vein (psnwd)](https://github.com/psnwd/vein) - HTTP framework with typed inputs, middleware, sessions, WebSockets and HTTP/2.
 
 ### Authentication
 
@@ -524,6 +526,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-etcd](https://github.com/wythe-ve/blood-etcd) - Client for etcd v3 with mutual TLS, transactions and an in-memory test backend.
 - [blood-pgkit](https://github.com/ericfode/blood-pgkit) - PostgreSQL helpers for typed tables, schema checks and throwaway test databases.
 - [hemo (syamilAbdillah)](https://github.com/syamilAbdillah/hemo) - Event-sourced aggregates and policies on FoundationDB.
+- [czernina](https://github.com/immannino/czernina) - DuckDB adapter for the official `sql` package with typed rows, transactions and migrations.
 
 ### AI and agent libraries
 
@@ -677,6 +680,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [cyclops](https://github.com/jimnguyendev/cyclops) - Headless browser for agents that runs scripts in V8. ([Site](https://jimnguyendev.github.io/cyclops/))
 - [orlok](https://github.com/husseymarcos/orlok) - Drives a real browser from the shell, one command at a time.
 - [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) 🔥 - Scrapes, crawls and maps sites, a rebuild of Firecrawl Local.
+- [bloodwright (Thimorrow)](https://github.com/Thimorrow/bloodwright) - Browser driver and test runner that is partly compatible with Playwright, alpha. ([Site](https://bloodwright.thimofej.de))
 
 ### Model inference
 
@@ -717,6 +721,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [Tarot-Mcp-Blood](https://github.com/Traves-Theberge/Tarot-Mcp-Blood) - MCP server for tarot readings.
 - [pi-blood](https://github.com/arhen/pi-blood) - Port of the Pi terminal coding agent, alpha.
 - [ccsync](https://github.com/aoprisan/ccsync/tree/main/blood) - Sync and back up Claude Code state across machines, with Git sync, encrypted archives, profiles and a TUI.
+- [skybleed](https://github.com/ribelo/skybleed) - Lets agents control Wayland desktops through MCP or a CLI, experimental.
 
 ### Databases and data engines
 
@@ -761,6 +766,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - Sends files between two computers with a short code and end-to-end encryption.
 - [gapdiff](https://github.com/heyitslks/gapdiff) - Finds where a file differs between two machines that share no network.
 - [runut](https://github.com/satyakwok/runut) - Finds failed requests in JSON and logfmt logs and groups them by the first problem seen. ([Site](https://runut.satyakwok.dev))
+- [workspace-launcher](https://github.com/lalvarezt/workspace-launcher) - Finds workspace folders and Git branches in the terminal and switches to them.
 
 ### Git and code review
 
@@ -810,6 +816,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [better-invoice](https://github.com/hazlijohar95/better-invoice) - Invoice maker that runs in the browser and exports PDF. ([Site](https://better-accountant.com))
 - [qr.den1zz.dev](https://github.com/Den1zzDev/qr.den1zz.dev) - QR code generator that runs in the browser. ([Site](https://qr.den1zz.dev))
 - [vrakhir](https://github.com/sergiotapia/vrakhir) - Checks web pages for SEO, readability and structured data from the command line.
+- [sanguina (rafadc)](https://github.com/rafadc/sanguina) - PDF reader for macOS and Linux with its own rendering engine.
 
 ### Terminals
 
@@ -837,6 +844,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bloodshot (eduardozf)](https://github.com/eduardozf/bloodshot) - Screenshot tool for Linux with annotations, text recognition and uploads to S3.
 - [bloodsnap](https://github.com/navinor/bloodsnap) - Screenshots and screen recording with an editor for Windows 11.
 - [Traylit](https://github.com/PranshuBasak/Traylit) - Sixty small image, video, audio, text and file tools in the Windows tray. ([Site](https://traylit.pranshubasak.site))
+- [muoi](https://github.com/louishuyng/muoi) - Launcher for macOS with file search, clipboard history, notes and extensions. ([Site](https://muoi.app))
 
 ### Disk and file managers
 
