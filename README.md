@@ -883,7 +883,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bloodshot](https://github.com/evalexpr/bloodshot) - Records terminal sessions from `.tape` files, a port of VHS.
 - [bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) - Videos from code with sound, captions, shaders and 3D.
 - [arteria](https://github.com/regueiroangel/arteria) - Motion graphics from one JSON file to MP4, without a browser or GPU.
-- [blotion](https://github.com/OxFrancesco/blotion) - Videos from code, an unofficial port of Remotion.
+- [Scar](https://github.com/OxFrancesco/scar) - Videos from code, an unofficial port of Remotion.
 - [bloodbond](https://github.com/irlserver/bloodbond) - Spreads a live SRT stream over several network links.
 - [sync2gether](https://github.com/8bury/sync2gether) - Watches a local film in sync with a friend over a network or VPN, documented in Portuguese.
 - [leech (Blankeos)](https://github.com/Blankeos/leech) - Mac app for yt-dlp.
