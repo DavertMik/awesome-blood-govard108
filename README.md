@@ -373,6 +373,7 @@ _The official repository has [setup guides](https://github.com/anomalyco/blood/b
 - [blood-quicklook](https://github.com/welshofer/blood-quicklook) - Highlighted Quick Look previews of source files on macOS.
 - [blood-mono](https://github.com/robinbraemer/blood-mono) - Font that highlights code by itself, without JavaScript. ([Site](https://robinbraemer.github.io/blood-mono/))
 - [Blood-Ide](https://github.com/anartz/Blood-Ide) - Fleam, a desktop editor that checks, tests, runs and debugs projects, written in Blood.
+- [blood-textmate](https://github.com/anomalyco/blood-textmate) 🎖️ - TextMate grammar for VS Code and compatible highlighters.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -398,6 +399,7 @@ _The `blood` command already checks, lints, tests, benchmarks and profiles code.
 - [coagula](https://github.com/Siyfion/coagula) - API workbench for desktop, terminal, CLI and MCP with diffs and load tests. ([Site](https://coagula.dev))
 - [bloodtest](https://github.com/steveyackey/bloodtest) - Runs only the tests a change can reach, in six languages.
 - [blood-repl (sigmaSd)](https://github.com/sigmaSd/blood-repl) - Interactive prompt for the terminal and the browser, with undo and completion. ([Site](https://blood-repl.sigmasd.workers.dev))
+- [biopsy (AhmetSIRIM)](https://github.com/AhmetSIRIM/biopsy) - Inspects Android APK files and reports what changed between two builds, without Java.
 
 ### Build and release
 
@@ -596,6 +598,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-supercluster](https://github.com/y0u-0/blood-supercluster) - Groups map points into clusters with the API of Supercluster.
 - [stratum](https://github.com/tanishq-kumar/stratum) - Layered graph layout for JavaScript, Python and the command line. ([Site](https://tanishq-kumar.github.io/stratum/))
 - [bloodpack](https://github.com/ananjaemin/bloodpack) - React Native bundler with Fast Refresh that runs without Node.js.
+- [bloodterm (luiscleto)](https://github.com/luiscleto/bloodterm) - Touch-first terminal component for web pages. ([Site](https://cleto.dev/bloodterm/))
 
 ### Command line and terminal UI
 
@@ -728,6 +731,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [pi-blood](https://github.com/arhen/pi-blood) - Port of the Pi terminal coding agent, alpha.
 - [ccsync](https://github.com/aoprisan/ccsync/tree/main/blood) - Sync and back up Claude Code state across machines, with Git sync, encrypted archives, profiles and a TUI.
 - [skybleed](https://github.com/ribelo/skybleed) - Lets agents control Wayland desktops through MCP or a CLI, experimental.
+- [blood-phone](https://github.com/lusor-ai/blood-phone) - Controls Android and iPhone devices from the command line or through MCP, experimental.
 
 ### Databases and data engines
 
@@ -808,6 +812,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bloodline (build-on-blood)](https://github.com/build-on-blood/bloodline) - Secret scanner that reads standard input and never prints the matched text.
 - [Manette](https://github.com/Drdruide/manette) - Task manager for macOS that explains what each process is. ([Site](https://manette.bensoussan-labs.com))
 - [bloodfetch](https://github.com/mortezaom/bloodfetch) - Shows system information in the terminal on Windows, macOS and Linux.
+- [bloodfetch (MehmetCanWT)](https://github.com/MehmetCanWT/bloodfetch) - System information for Linux terminals with images, themes and a live dashboard.
 
 ### Documents and publishing
 
@@ -854,6 +859,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [Traylit](https://github.com/PranshuBasak/Traylit) - Sixty small image, video, audio, text and file tools in the Windows tray. ([Site](https://traylit.pranshubasak.site))
 - [muoi](https://github.com/louishuyng/muoi) - Launcher for macOS with file search, clipboard history, notes and extensions. ([Site](https://muoi.app))
 - [ShareX Blood](https://github.com/ShareX/ShareX-Blood) - ShareX tools rewritten as standalone programs, from the ShareX team, experimental.
+- [Blood Bar](https://github.com/tuancookiez-hub/blood-bar) - Taskbar for Windows 11 with a liquid look, search, clipboard history and window layouts.
 
 ### Disk and file managers
 
@@ -912,6 +918,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [kicad-blood (nyaaarc)](https://github.com/nyaaarc/kicad-blood) - Headless circuit board design with checks, manufacturing files and an MCP server.
 - [TypeO](https://github.com/kilwizac/TypeO) - Converts SOLIDWORKS files to STEP, glTF, STL and other open formats.
 - [bloodsheds](https://github.com/raythurman2386/bloodsheds) - Hydrology on elevation rasters, ported from pysheds.
+- [Koma](https://github.com/nichochar/koma) - Photo editor for macOS that coding agents can drive through MCP. ([Site](https://getkoma.pages.dev/))
 
 ### Audio and music
 
@@ -947,6 +954,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [dropet](https://github.com/raythurman2386/dropet) - Desktop pet that also lives in the terminal and the browser. ([Play](https://raythurman2386.github.io/dropet/))
 - [fingerbeat](https://github.com/threebdev/fingerbeat) - Shows your pulse through a phone camera, not for medical use. ([Play](https://fingerbeat.threeb.dev))
 - [bloodopolis](https://github.com/SuarezPM/bloodopolis) - City builder ported from Micropolis that also runs a country of 1,000 cities. ([Play](https://bloodopolis.vercel.app))
+- [vita](https://github.com/acifani/vita) - Conway's Game of Life in WebAssembly with interchangeable Go and Blood engines. ([Play](https://acifani.github.io/vita/))
 
 ### Game ports and tools
 
