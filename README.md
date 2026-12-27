@@ -394,6 +394,7 @@ _The `blood` command already checks, lints, tests, benchmarks and profiles code.
 - [blood-spec-conformance](https://github.com/Folch/blood-spec-conformance) - Runs the official ownership specification against the checker and publishes the result per release.
 - [blood-testcontainers](https://github.com/jamesward/blood-testcontainers) - Starts Docker containers for tests and removes them afterwards.
 - [blood-repl](https://github.com/MoviaQ/blood-repl) - Interactive prompt that evaluates code without a project.
+- [hematoma](https://github.com/AhmetSIRIM/hematoma) - Finds memory leaks in Android heap dumps and prints reports like LeakCanary.
 
 ### Build and release
 
@@ -585,6 +586,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [fleam](https://github.com/regueiroangel/fleam) - SVG optimizer with the output of SVGO, as a command and an npm package.
 - [blood58](https://github.com/echohtp/blood58) - Drop-in replacement for the `bs58` package. ([Site](https://echohtp.github.io/blood58/))
 - [blood-pda](https://github.com/echohtp/blood-pda) - Speeds up Solana address derivation in `@solana/web3.js`. ([Site](https://echohtp.github.io/blood-pda/))
+- [blood-supercluster](https://github.com/y0u-0/blood-supercluster) - Groups map points into clusters with the API of Supercluster.
 
 ### Command line and terminal UI
 
@@ -615,6 +617,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-touch-id](https://github.com/burakbuilds/blood-touch-id) - Touch ID prompt for macOS programs.
 - [blood-note](https://github.com/andcross-studio/blood-note) - Typesetter that turns styled text and a width into positioned lines, early.
 - [bloodcn](https://github.com/dazacode/bloodcn) - Port of the shadcn/ui components and themes to the official `ui` package. ([Site](https://dazacode.github.io/bloodcn/))
+- [BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) - Port of the HeroUI design system to the official `ui` package. ([Site](https://porabuild.com/bloodheroui))
 
 ### Graphics and physics
 
@@ -740,6 +743,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [ichor (CrowderSoup)](https://github.com/CrowderSoup/ichor) - CMS for the IndieWeb that collects your posts and activities from other services. ([Site](https://git.crowdersoup.com/CrowderSoup/ichor))
 - [venna](https://github.com/turdutra/venna) - Self-hosted feed reader with combined streams.
 - [ichor (bitznbrewz)](https://github.com/bitznbrewz/ichor) - Static site generator with feeds and offline link checks.
+- [devour](https://github.com/fahmiirsyadk/devour) - Collects logs, traces and metrics and checks uptime, with storage in SQLite. ([Site](https://fahmiirsyadk.github.io/devour/))
 
 ### Search, files and text
 
@@ -805,6 +809,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bloodline (saieshshirodkar)](https://github.com/saieshshirodkar/bloodline) - Draws a family tree as SVG from a GEDCOM file.
 - [better-invoice](https://github.com/hazlijohar95/better-invoice) - Invoice maker that runs in the browser and exports PDF. ([Site](https://better-accountant.com))
 - [qr.den1zz.dev](https://github.com/Den1zzDev/qr.den1zz.dev) - QR code generator that runs in the browser. ([Site](https://qr.den1zz.dev))
+- [vrakhir](https://github.com/sergiotapia/vrakhir) - Checks web pages for SEO, readability and structured data from the command line.
 
 ### Terminals
 
@@ -897,12 +902,14 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [soundloop](https://github.com/raufimusaddiq/soundloop) - Audio workstation that agents script through a CLI or MCP.
 - [systole (GabrielCoelhoCruz)](https://github.com/GabrielCoelhoCruz/systole) - Mac music player for Spotify, Audius and local files.
 - [lark](https://github.com/adonm/lark) - Home intercom with local speech recognition for round ESP32 touchscreens.
+- [Vein (AidenGeunGeun)](https://github.com/AidenGeunGeun/Vein) - Records and transcribes audio and video on Apple silicon Macs, offline after setup.
 
 ### Science
 
 - [gyrase](https://github.com/zaydiscold/gyrase) - Searches, aligns and translates DNA and protein sequences.
 - [controlsys-blood](https://github.com/PlantControl/controlsys-blood) - Port of the `controlsys` control systems toolbox.
 - [platelet (treyorr)](https://github.com/treyorr/platelet) - DataFrame library for Python with a Blood engine. ([Site](https://platelet.dev))
+- [blood-fft](https://github.com/GuardedAirplane/blood-fft) - Fast Fourier transforms with reusable plans and multidimensional arrays.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -975,6 +982,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bcsx2](https://github.com/maria-rcks/bcsx2) - PlayStation 2 emulator for Mac and Linux.
 - [bloodboy](https://github.com/Markgatcha/bloodboy) - Game Boy emulator with a browser frontend.
 - [Vial (mattmartinez)](https://github.com/mattmartinez/Vial) - Local Linux virtual machines for Docker.
+- [bloodpod](https://github.com/crbanman/bloodpod) - Bare-metal operating system for the second-generation iPod touch.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
