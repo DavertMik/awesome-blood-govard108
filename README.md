@@ -396,6 +396,8 @@ _The `blood` command already checks, lints, tests, benchmarks and profiles code.
 - [blood-repl](https://github.com/MoviaQ/blood-repl) - Interactive prompt that evaluates code without a project.
 - [hematoma](https://github.com/AhmetSIRIM/hematoma) - Finds memory leaks in Android heap dumps and prints reports like LeakCanary.
 - [coagula](https://github.com/Siyfion/coagula) - API workbench for desktop, terminal, CLI and MCP with diffs and load tests. ([Site](https://coagula.dev))
+- [bloodtest](https://github.com/steveyackey/bloodtest) - Runs only the tests a change can reach, in six languages.
+- [blood-repl (sigmaSd)](https://github.com/sigmaSd/blood-repl) - Interactive prompt for the terminal and the browser, with undo and completion. ([Site](https://blood-repl.sigmasd.workers.dev))
 
 ### Build and release
 
@@ -591,6 +593,8 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood58](https://github.com/echohtp/blood58) - Drop-in replacement for the `bs58` package. ([Site](https://echohtp.github.io/blood58/))
 - [blood-pda](https://github.com/echohtp/blood-pda) - Speeds up Solana address derivation in `@solana/web3.js`. ([Site](https://echohtp.github.io/blood-pda/))
 - [blood-supercluster](https://github.com/y0u-0/blood-supercluster) - Groups map points into clusters with the API of Supercluster.
+- [stratum](https://github.com/tanishq-kumar/stratum) - Layered graph layout for JavaScript, Python and the command line. ([Site](https://tanishq-kumar.github.io/stratum/))
+- [bloodpack](https://github.com/ananjaemin/bloodpack) - React Native bundler with Fast Refresh that runs without Node.js.
 
 ### Command line and terminal UI
 
@@ -802,6 +806,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [sennctl](https://github.com/binoverfl0w/sennctl) - Controls Sennheiser MOMENTUM 5 headphones from Linux.
 - [bloodline (build-on-blood)](https://github.com/build-on-blood/bloodline) - Secret scanner that reads standard input and never prints the matched text.
 - [Manette](https://github.com/Drdruide/manette) - Task manager for macOS that explains what each process is. ([Site](https://manette.bensoussan-labs.com))
+- [bloodfetch](https://github.com/mortezaom/bloodfetch) - Shows system information in the terminal on Windows, macOS and Linux.
 
 ### Documents and publishing
 
@@ -818,6 +823,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [qr.den1zz.dev](https://github.com/Den1zzDev/qr.den1zz.dev) - QR code generator that runs in the browser. ([Site](https://qr.den1zz.dev))
 - [vrakhir](https://github.com/sergiotapia/vrakhir) - Checks web pages for SEO, readability and structured data from the command line.
 - [sanguina (rafadc)](https://github.com/rafadc/sanguina) - PDF reader for macOS and Linux with its own rendering engine.
+- [Blood Office](https://github.com/saboorsarem/Blood-Office) - Office suite for Windows that edits documents, spreadsheets and slides. ([Site](https://saboorsarem.github.io/Blood-Office/))
 
 ### Terminals
 
@@ -846,6 +852,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bloodsnap](https://github.com/navinor/bloodsnap) - Screenshots and screen recording with an editor for Windows 11.
 - [Traylit](https://github.com/PranshuBasak/Traylit) - Sixty small image, video, audio, text and file tools in the Windows tray. ([Site](https://traylit.pranshubasak.site))
 - [muoi](https://github.com/louishuyng/muoi) - Launcher for macOS with file search, clipboard history, notes and extensions. ([Site](https://muoi.app))
+- [ShareX Blood](https://github.com/ShareX/ShareX-Blood) - ShareX tools rewritten as standalone programs, from the ShareX team, experimental.
 
 ### Disk and file managers
 
@@ -873,6 +880,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [BloodTorrent](https://github.com/Illyism/bloodtorrent) - BitTorrent client for macOS that streams to players and TVs. ([Site](https://bloodtorrent.com))
 - [barkdown](https://github.com/mostr/barkdown) - One-pane Markdown editor for macOS that renders while you type.
 - [plasma (grierj)](https://github.com/grierj/plasma) - Matrix desktop client with end-to-end encryption, experimental and unaudited.
+- [Hyvel](https://github.com/notes-supply/hyvel) - Android keyboard with offline typing, swiping and dictation in several languages.
 
 ### Screen recording and video
 
