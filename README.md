@@ -467,6 +467,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-inertia](https://github.com/logres-io/blood-inertia) - Inertia adapter for the official `http` package.
 - [vein (psnwd)](https://github.com/psnwd/vein) - HTTP framework with typed inputs, middleware, sessions, WebSockets and HTTP/2.
 - [Kardio](https://github.com/dzmitrys-dev/kardio) - Pre-alpha web framework with an HTTP server, app scaffolding, code generators and contract checks that suggest patches.
+- [blust](https://github.com/amragaey/blust) - Small web framework with an API modeled on Express. ([Site](https://blust.dev))
 
 ### Authentication
 
@@ -592,6 +593,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-finance](https://github.com/dpraanav558-glitch/blood-finance) - Works out loans, interest, returns, bonds and leases, and prints every step of each result.
 - [h264](https://github.com/rvben/h264.blood) - Decodes progressive 8-bit H.264 video into YCbCr planes in memory.
 - [bpypdf](https://github.com/qnoox/bpypdf) - Reads, searches, edits and cleans PDF files from Python with the API of pypdf.
+- [heme](https://github.com/DuoSRX/heme) - Streaming image processor with 15 codecs, a CLI and an HTTP image server. ([Site](https://heme.cc))
 
 ### JavaScript packages built with Blood
 
@@ -655,6 +657,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-webgl](https://github.com/yusakman/blood-webgl) - WebGL2 bindings with a host you can test.
 - [blood-font-raster](https://github.com/adonm/blood-font-raster) - Rasterizes TrueType, OpenType and WOFF glyphs.
 - [blood-physics](https://github.com/R3DIANCE/blood-physics) - Rigid bodies in 2D and 3D, based on Box2D and Box3D.
+- [serum](https://github.com/NovusEdge/serum) - Looping WGSL shaders for the official `shader` package, with labelled controls. ([Site](https://blshaders.khimani.dev))
 
 ### Game engines
 
@@ -881,6 +884,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bloodlet](https://github.com/diegopluna/bloodlet) - Finds and deletes disk space that projects no longer need.
 - [rune-explorer](https://github.com/p4cs-974/rune-explorer) - File manager for macOS and Linux.
 - [Vein (goamaan)](https://github.com/goamaan/Vein) - Finder alternative for macOS with a disk space map and undo.
+- [hemorrhage](https://github.com/consolelabs/hemorrhage) - Disk cleaner for the macOS terminal that follows the rules of Mole. ([Site](https://hemorrhage.console.so))
 
 ### Productivity and communication
 
@@ -931,6 +935,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [TypeO](https://github.com/kilwizac/TypeO) - Converts SOLIDWORKS files to STEP, glTF, STL and other open formats.
 - [bloodsheds](https://github.com/raythurman2386/bloodsheds) - Hydrology on elevation rasters, ported from pysheds.
 - [Koma](https://github.com/nichochar/koma) - Photo editor for macOS that coding agents can drive through MCP. ([Site](https://getkoma.pages.dev/))
+- [sculptis](https://github.com/QromaDigital/sculptis) - Turns short text scripts into 3D models, renders and drawings, on Windows and in the browser.
 
 ### Audio and music
 
@@ -940,6 +945,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [systole (GabrielCoelhoCruz)](https://github.com/GabrielCoelhoCruz/systole) - Mac music player for Spotify, Audius and local files.
 - [lark](https://github.com/adonm/lark) - Home intercom with local speech recognition for round ESP32 touchscreens.
 - [Vein (AidenGeunGeun)](https://github.com/AidenGeunGeun/Vein) - Records and transcribes audio and video on Apple silicon Macs, offline after setup.
+- [retake](https://github.com/nodetool-ai/retake) - Music studio where an agent writes each song as a program. ([Site](https://nodetool.ai/retake/))
 
 ### Science
 
@@ -1022,6 +1028,8 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bloodboy](https://github.com/Markgatcha/bloodboy) - Game Boy emulator with a browser frontend.
 - [Vial (mattmartinez)](https://github.com/mattmartinez/Vial) - Local Linux virtual machines for Docker.
 - [bloodpod](https://github.com/crbanman/bloodpod) - Bare-metal operating system for the second-generation iPod touch.
+- [bloodvm](https://github.com/Deepam02/bloodvm) - Virtual machine monitor for microVMs that speaks the Firecracker API, experimental.
+- [bloody-boy](https://github.com/Adolanium/bloody-boy) - Game Boy, Game Boy Color and Game Boy Advance emulator for Windows.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
