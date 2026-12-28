@@ -749,7 +749,6 @@ _Programs written in Blood, from weekend experiments to daily tools._
 ### Servers and self-hosting
 
 - [nats-blood](https://github.com/pnocera/nats-blood) - Core NATS server.
-- [marrow (pathei-kosmos)](https://github.com/pathei-kosmos/marrow) - In-memory key-value server that speaks the Redis protocol.
 - [blade](https://github.com/ryuzcorp/blade) - Runtime for Durable Objects.
 - [systole (imranbarbhuiya)](https://github.com/imranbarbhuiya/systole) - Background job server with queues, schedules and workflows in one SQLite file. ([Site](https://systole.parbez.me/))
 - [period](https://github.com/puppetto/period) - Cron scheduler with local history and live reload. ([Site](https://period-cli.pages.dev))
@@ -837,7 +836,6 @@ _Programs written in Blood, from weekend experiments to daily tools._
 ### Terminals
 
 - [hemopty](https://github.com/nathbns/hemopty) - Terminal for macOS and Linux with tabs and splits, configured by text. ([Site](https://hemopty.nathanbensoussan.me))
-- [bloodterm](https://github.com/aikhe/bloodterm) - Terminal for Windows with sessions that outlive the window.
 - [ttb](https://github.com/nathabonfim59/ttb) - Terminal workbench whose shells keep running after the window closes. ([Site](https://nathabonfim59.github.io/ttb/))
 
 ### Launchers and desktop utilities
