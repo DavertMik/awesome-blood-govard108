@@ -672,6 +672,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-physics](https://github.com/R3DIANCE/blood-physics) - Rigid bodies in 2D and 3D, based on Box2D and Box3D.
 - [serum](https://github.com/NovusEdge/serum) - Looping WGSL shaders for the official `shader` package, with labelled controls. ([Site](https://blshaders.khimani.dev))
 - [vkblood](https://github.com/obselate/vkblood) - Vulkan loader for Linux with a C and C++ header generator and optional validation.
+- [BloodKit (rastreus)](https://github.com/rastreus/bloodkit) - Metal demo for macOS with particles, a glass interface and small standalone examples.
 
 ### Game engines
 
@@ -687,6 +688,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [claude-clot-engine](https://github.com/TeodorVecerdi/claude-clot-engine) - Small 3D engine and scene editor for the browser. ([Site](https://vecerdi.ai/claude-clot-engine/dist/))
 - [blood-ecs](https://github.com/R3DIANCE/blood-ecs) - Entity component system. ([Site](https://r3diance.github.io/cells/p/@r3diance/ecs))
 - [Vein Engine](https://github.com/khalilelghoul01/vein-engine) - 2D and 3D engine for macOS with an editor that people and agents share.
+- [ORC BLOOD](https://github.com/TheOrcDev/orc-blood) - 3D engine that coding agents drive through files and one command, for browser games. ([Site](https://www.orcblood.dev))
 
 ### Runtime, services and observability
 
@@ -758,6 +760,8 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [skybleed](https://github.com/ribelo/skybleed) - Lets agents control Wayland desktops through MCP or a CLI, experimental.
 - [blood-phone](https://github.com/lusor-ai/blood-phone) - Controls Android and iPhone devices from the command line or through MCP, experimental.
 - [bloodwall](https://github.com/yanstd888/bloodwall) - Hook for coding agents that redacts secrets, blocks credential files and scans MCP servers. ([Site](https://yanstd.dev/bloodwall/))
+- [Lovablood](https://github.com/adirbenyossef/lovablood) - Builds web apps from a description on your own computer with your AI account. ([Site](https://lovablood.dev))
+- [marrow (austeane)](https://github.com/austeane/blood-marrow) - Searches past sessions of coding agents from the command line.
 
 ### Databases and data engines
 
@@ -849,6 +853,8 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bloodfetch](https://github.com/mortezaom/bloodfetch) - Shows system information in the terminal on Windows, macOS and Linux.
 - [bloodfetch (MehmetCanWT)](https://github.com/MehmetCanWT/bloodfetch) - System information for Linux terminals with images, themes and a live dashboard.
 - [boxcrane](https://github.com/ZNZ-systems/boxcrane) - Linux virtual machines and workspaces for Apple silicon Macs, with Docker support. ([Site](https://znz-systems.github.io/boxcrane/))
+- [Gutted](https://github.com/Stephanvs/gutted) - Reverse engineering toolkit with a disassembler and decompiler for ELF, PE and Mach-O, in development.
+- [aws-waf-simulator](https://github.com/rezigned/aws-waf-simulator) - Traces and compares AWS WAF rules in the browser without uploading them. ([Site](https://rezigned.com/aws-waf-simulator/))
 
 ### Documents and publishing
 
@@ -929,6 +935,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [plasma (grierj)](https://github.com/grierj/plasma) - Matrix desktop client with end-to-end encryption, experimental and unaudited.
 - [Hyvel](https://github.com/notes-supply/hyvel) - Android keyboard with offline typing, swiping and dictation in several languages.
 - [BloodVault](https://github.com/DevModee/BloodVault) - Markdown notes app for Windows that opens Obsidian vaults, with backlinks, tags and search.
+- [Aorta](https://github.com/aarushvan/Aorta) - Native code editor for Windows and macOS with VS Code shortcuts, preview. ([Site](https://aarush.tech/Aorta/))
 
 ### Screen recording and video
 
@@ -1049,6 +1056,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bless (ryuzcorp)](https://github.com/ryuzcorp/bless) - JavaScript engine and small Node.js-like runtime made for Durable Objects, early.
 - [Visual Blood](https://github.com/f-hq/visualblood) - Interpreter and native compiler for VBA, VB6 and VBScript. ([Site](https://vb.f-office.org))
 - [blood-quickjs](https://github.com/benallfree/blood-quickjs) - Port of the QuickJS JavaScript engine for embedding, with a `qjs` command.
+- [bloody-wasm](https://github.com/evacchi/bloody-wasm) - WebAssembly 2.0 runtime with WASI preview 1, an interpreter and a JIT compiler.
 
 ### Operating systems and emulators
 
