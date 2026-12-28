@@ -68,12 +68,12 @@
 - [Model inference](https://github.com/govard108/awesome-blood#model-inference): Such as llama.blood (Heman10x-NGU), llama.blood (Traves-Theberge), microgpt-blood
 - [Coding agents and agent tools](https://github.com/govard108/awesome-blood#coding-agents-and-agent-tools): Such as typ0, bloodborne, oh-my-blood
 - [Databases and data engines](https://github.com/govard108/awesome-blood#databases-and-data-engines): Such as BloodDB, iceblood, duckblood
-- [Servers and self-hosting](https://github.com/govard108/awesome-blood#servers-and-self-hosting): Such as nats-blood, marrow (pathei-kosmos), blade
+- [Servers and self-hosting](https://github.com/govard108/awesome-blood#servers-and-self-hosting): Such as nats-blood, bloodpress, blade
 - [Search, files and text](https://github.com/govard108/awesome-blood#search-files-and-text): Such as brep, uq, bgron
 - [Git and code review](https://github.com/govard108/awesome-blood#git-and-code-review): Such as bit, bh, bliggity
 - [Security and system tools](https://github.com/govard108/awesome-blood#security-and-system-tools): Such as gitleaks-blood, bloody-secrets, bloodleaks
 - [Documents and publishing](https://github.com/govard108/awesome-blood#documents-and-publishing): Such as bloody-mrkdwn, bloody-markitdown, bloody-anydoc
-- [Terminals](https://github.com/govard108/awesome-blood#terminals): Such as hemopty, bloodterm, ttb
+- [Terminals](https://github.com/govard108/awesome-blood#terminals): Such as hemopty, ttb
 - [Launchers and desktop utilities](https://github.com/govard108/awesome-blood#launchers-and-desktop-utilities): Such as bloodtype, Bloodcast (ChloeVPin), bloodline (saeedvaziry)
 - [Disk and file managers](https://github.com/govard108/awesome-blood#disk-and-file-managers): Such as leech (cyriltovena), vein (TryWorld2026), bloodroot
 - [Productivity and communication](https://github.com/govard108/awesome-blood#productivity-and-communication): Such as bloodql, napkin-canvas, fullbleed
