@@ -613,6 +613,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [stratum](https://github.com/tanishq-kumar/stratum) - Layered graph layout for JavaScript, Python and the command line. ([Site](https://tanishq-kumar.github.io/stratum/))
 - [bloodpack](https://github.com/ananjaemin/bloodpack) - React Native bundler with Fast Refresh that runs without Node.js.
 - [bloodterm (luiscleto)](https://github.com/luiscleto/bloodterm) - Touch-first terminal component for web pages. ([Site](https://cleto.dev/bloodterm/))
+- [blood-vad](https://github.com/y0u-0/blood-vad) - Detects speech in audio with the Silero model, in WebAssembly or as a native library.
 
 ### Command line and terminal UI
 
@@ -761,6 +762,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [buckdb](https://github.com/GJMcClintock/buckdb) - Desktop window and DuckDB-compatible engine for local data files.
 - [semantic](https://github.com/upperbounds/semantic) - Queries, converts and validates RDF data from the command line.
 - [BloodLog](https://github.com/0xkernveil/BloodLog) - Streams, remaps and searches logs locally with Sigma detection rules.
+- [sic](https://github.com/sickerine/sic) - Search engine for words and meaning that follows the Meilisearch API, experimental.
 
 ### Servers and self-hosting
 
@@ -777,6 +779,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [ichor (bitznbrewz)](https://github.com/bitznbrewz/ichor) - Static site generator with feeds and offline link checks.
 - [devour](https://github.com/fahmiirsyadk/devour) - Collects logs, traces and metrics and checks uptime, with storage in SQLite. ([Site](https://fahmiirsyadk.github.io/devour/))
 - [pulse (SnaetWarre)](https://github.com/SnaetWarre/pulse) - In-memory data store for Linux that speaks the Redis protocol, with an append-only file.
+- [bloodfrost](https://github.com/getbloodfrost/bloodfrost) - Gateway to OpenAI-compatible language model APIs with failover, team accounts, budgets and an admin console.
 
 ### Search, files and text
 
@@ -797,6 +800,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [workspace-launcher](https://github.com/lalvarezt/workspace-launcher) - Finds workspace folders and Git branches in the terminal and switches to them.
 - [bcloc](https://github.com/caspiano/blood-cloc) - Counts code, comments and blank lines by language.
 - [blood-bank](https://github.com/arxhr007/blood-bank) - Collection of everyday command-line tools such as `ls`, `head` and `awk` for Linux and Windows.
+- [brsync](https://github.com/isturiz/brsync) - Copies and syncs files over the rsync protocol, also with a stock `rsync` on the other end.
 
 ### Git and code review
 
@@ -858,6 +862,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [hemopty](https://github.com/nathbns/hemopty) - Terminal for macOS and Linux with tabs and splits, configured by text. ([Site](https://hemopty.nathanbensoussan.me))
 - [ttb](https://github.com/nathabonfim59/ttb) - Terminal workbench whose shells keep running after the window closes. ([Site](https://nathabonfim59.github.io/ttb/))
 - [osh-blood](https://github.com/oneshell-sh/osh-blood) - Shell that runs POSIX sh, Bash and Zsh scripts and configuration, alpha. ([Site](https://oneshell.sh/blood))
+- [blood-core](https://github.com/Walkercito/blood-core) - Keeps Linux terminals and coding agents running behind a small API, a rewrite of herdr-core.
 
 ### Launchers and desktop utilities
 
@@ -954,6 +959,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [lark](https://github.com/adonm/lark) - Home intercom with local speech recognition for round ESP32 touchscreens.
 - [Vein (AidenGeunGeun)](https://github.com/AidenGeunGeun/Vein) - Records and transcribes audio and video on Apple silicon Macs, offline after setup.
 - [retake](https://github.com/nodetool-ai/retake) - Music studio where an agent writes each song as a program. ([Site](https://nodetool.ai/retake/))
+- [luup](https://github.com/staltz/luup) - One-track looper as a CLAP audio plugin for Apple silicon Macs.
 
 ### Science
 
@@ -997,6 +1003,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [espectral-client](https://github.com/hensito701/espectral-client) - Minecraft launcher for vanilla, Fabric, NeoForge and Forge. ([Site](https://espectral.uhce.top/client))
 - [bloodswarm](https://github.com/IKatsuba/bloodswarm) - Two AI agents command particle swarms in the terminal.
 - [sheepit-cli](https://github.com/Microck/sheepit-cli) - Terminal client for the SheepIt render farm. ([Site](https://sheepit.micr.dev))
+- [s2replay](https://github.com/paralin/s2replay) - Decodes Deadlock replay files into events, with an experimental Blood version beside the Go one.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -1026,6 +1033,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [Quarz](https://github.com/cinderflaer/Quarz) - Experimental Rust compiler, formatter and linter in one binary. ([Site](https://quarz.xenoo.dev))
 - [bode](https://github.com/guychai/bode) - JavaScript engine and Node.js-compatible runtime written from scratch, pre-alpha.
 - [bless (ryuzcorp)](https://github.com/ryuzcorp/bless) - JavaScript engine and small Node.js-like runtime made for Durable Objects, early.
+- [Visual Blood](https://github.com/f-hq/visualblood) - Interpreter and native compiler for VBA, VB6 and VBScript. ([Site](https://vb.f-office.org))
 
 ### Operating systems and emulators
 
