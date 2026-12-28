@@ -403,6 +403,7 @@ _The `blood` command already checks, lints, tests, benchmarks and profiles code.
 - [blood-repl (sigmaSd)](https://github.com/sigmaSd/blood-repl) - Interactive prompt for the terminal and the browser, with undo and completion. ([Site](https://blood-repl.sigmasd.workers.dev))
 - [biopsy (AhmetSIRIM)](https://github.com/AhmetSIRIM/biopsy) - Inspects Android APK files and reports what changed between two builds, without Java.
 - [blood-in-the-browser](https://github.com/blood-school/blood-in-the-browser) - Checks and tests programs in a web page with the official compiler built as WebAssembly. ([Site](https://blood.school/try/))
+- [blood-bdd](https://github.com/donvargax/blood-bdd) - Turns Gherkin feature files into ordinary tests, run in process and against the built program.
 
 ### Build and release
 
@@ -522,7 +523,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [discord.blood](https://github.com/infinitytmbots/discord.blood) - Discord bot library with typed slash commands, sharding and offline tests. ([Site](https://discord.bloodpkgs.org/))
 - [bloodycord](https://github.com/fishyrene/bloodycord) - Discord package where a function's name and parameters become the slash command.
 - [telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood) - All methods and types of the Telegram Bot API, with long polling and webhooks.
-- [hemogram](https://github.com/AmanoTeam/hemogram) - Telegram client library on MTProto, modeled on grammers, experimental.
+- [hemogram (AmanoTeam)](https://github.com/AmanoTeam/hemogram) - Telegram client library on MTProto, modeled on grammers, experimental.
 - [inboxjot-blood](https://github.com/inboxjot/inboxjot-blood) - Official SDK of the Inboxjot email API. ([Site](https://inboxjot.com/docs))
 - [Bloodcord](https://github.com/Logan9312/Bloodcord) - Discord library with typed slash commands, components and voice, early.
 - [bloodgram](https://github.com/BlindMaster24/bloodgram) - Telegram Bot API framework modeled on aiogram, with a dispatcher, middleware and stored conversation state.
@@ -544,6 +545,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [czernina](https://github.com/immannino/czernina) - DuckDB adapter for the official `sql` package with typed rows, transactions and migrations.
 - [linq](https://github.com/dzmitrys-dev/linq-blood-lang) - Pre-alpha query library with C# LINQ-style operators over lists and streams, and a typed SQL builder for SQLite and PostgreSQL.
 - [Bloody Duck](https://github.com/crazy-treyn/bloody-duck) - Embeds DuckDB in native programs or the browser, with Arrow support, experimental.
+- [blood-spark](https://github.com/com-vitthalmirji/blood-spark) - Apache Spark client that speaks Spark Connect over gRPC, with a command-line tool. ([Site](https://blood-spark.dev))
 
 ### AI and agent libraries
 
@@ -603,6 +605,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-hangul](https://github.com/1uv0cean/blood-hangul) - Korean text search by initials and partial syllables, with ranking and match highlighting. ([Site](https://1uv0cean.github.io/blood-hangul/?lang=en))
 - [sera](https://github.com/m-srk/sera) - Derives serialization to JSON, MessagePack and CBOR from one type definition.
 - [blood-i18n](https://github.com/FernandoX7/blood-i18n) - Localized plurals, numbers, currencies, dates and MessageFormat 2 messages.
+- [bloodpdf](https://github.com/ilyasakin/bloodpdf) - Renders HTML and CSS to PDF from a command line or an import-free WebAssembly module. ([Site](https://ilyasakin.dev/bloodpdf/))
 
 ### JavaScript packages built with Blood
 
@@ -695,6 +698,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [vein (ale0aranda)](https://github.com/ale0aranda/vein) - Runs external commands and captures their output.
 - [blood-dotenv](https://github.com/oieduardorabelo/blood-dotenv) - Reads environment variables with a `.env` fallback.
 - [blood-cron](https://github.com/R3DIANCE/blood-cron) - Cron expressions and a job queue that take the time from you instead of a clock. ([Site](https://r3diance.github.io/cells/p/@r3diance/cron))
+- [blood-conc](https://github.com/sourcegraph-community/blood-conc) - Bounded pools, parallel iteration and ordered callbacks, a port of the Go library conc.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -783,6 +787,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [devour](https://github.com/fahmiirsyadk/devour) - Collects logs, traces and metrics and checks uptime, with storage in SQLite. ([Site](https://fahmiirsyadk.github.io/devour/))
 - [pulse (SnaetWarre)](https://github.com/SnaetWarre/pulse) - In-memory data store for Linux that speaks the Redis protocol, with an append-only file.
 - [bloodfrost](https://github.com/getbloodfrost/bloodfrost) - Gateway to OpenAI-compatible language model APIs with failover, team accounts, budgets and an admin console.
+- [hematite](https://github.com/Psycarlo/hematite) - Esplora and Electrum server that indexes blocks from Bitcoin Core, experimental.
 
 ### Search, files and text
 
@@ -861,6 +866,8 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [vrakhir](https://github.com/sergiotapia/vrakhir) - Checks web pages for SEO, readability and structured data from the command line.
 - [sanguina (rafadc)](https://github.com/rafadc/sanguina) - PDF reader for macOS and Linux with its own rendering engine.
 - [Blood Office](https://github.com/saboorsarem/Blood-Office) - Office suite for Windows that edits documents, spreadsheets and slides. ([Site](https://saboorsarem.github.io/Blood-Office/))
+- [pdfblood](https://github.com/ohernandezdev/pdfblood) - Extracts Markdown and tables from PDFs, and merges, splits and fills them.
+- [hemogram (lucianfialho)](https://github.com/lucianfialho/hemogram) - Draws flowcharts in a subset of Mermaid syntax as SVG. ([Site](https://lucianfialho.github.io/hemogram/))
 
 ### Terminals
 
@@ -1041,6 +1048,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bode](https://github.com/guychai/bode) - JavaScript engine and Node.js-compatible runtime written from scratch, pre-alpha.
 - [bless (ryuzcorp)](https://github.com/ryuzcorp/bless) - JavaScript engine and small Node.js-like runtime made for Durable Objects, early.
 - [Visual Blood](https://github.com/f-hq/visualblood) - Interpreter and native compiler for VBA, VB6 and VBScript. ([Site](https://vb.f-office.org))
+- [blood-quickjs](https://github.com/benallfree/blood-quickjs) - Port of the QuickJS JavaScript engine for embedding, with a `qjs` command.
 
 ### Operating systems and emulators
 
