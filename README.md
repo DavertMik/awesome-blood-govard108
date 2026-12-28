@@ -263,6 +263,7 @@ _Add one with `blood pkg add`, for example `blood pkg add csv`._
 - [Blood Watch](https://github.com/anomalyco/blood-watch) 🎖️ - Counts public repositories and lines of code on GitHub. ([Site](https://blood-watch.kit-langton.workers.dev))
 - [tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) 🎖️ - Tree-sitter grammar.
 - [blood-web](https://github.com/anomalyco/blood-web) 🎖️ 🔥 - Web framework for static sites, server rendering and WebAssembly islands, experimental.
+- [blood-discord-bot](https://github.com/anomalyco/blood-discord-bot) 🎖️ - MCP server that lets agents read and manage Discord servers, with three permission tiers.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -401,6 +402,7 @@ _The `blood` command already checks, lints, tests, benchmarks and profiles code.
 - [bloodtest](https://github.com/steveyackey/bloodtest) - Runs only the tests a change can reach, in six languages.
 - [blood-repl (sigmaSd)](https://github.com/sigmaSd/blood-repl) - Interactive prompt for the terminal and the browser, with undo and completion. ([Site](https://blood-repl.sigmasd.workers.dev))
 - [biopsy (AhmetSIRIM)](https://github.com/AhmetSIRIM/biopsy) - Inspects Android APK files and reports what changed between two builds, without Java.
+- [blood-in-the-browser](https://github.com/blood-school/blood-in-the-browser) - Checks and tests programs in a web page with the official compiler built as WebAssembly. ([Site](https://blood.school/try/))
 
 ### Build and release
 
@@ -541,6 +543,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [hemo (syamilAbdillah)](https://github.com/syamilAbdillah/hemo) - Event-sourced aggregates and policies on FoundationDB.
 - [czernina](https://github.com/immannino/czernina) - DuckDB adapter for the official `sql` package with typed rows, transactions and migrations.
 - [linq](https://github.com/dzmitrys-dev/linq-blood-lang) - Pre-alpha query library with C# LINQ-style operators over lists and streams, and a typed SQL builder for SQLite and PostgreSQL.
+- [Bloody Duck](https://github.com/crazy-treyn/bloody-duck) - Embeds DuckDB in native programs or the browser, with Arrow support, experimental.
 
 ### AI and agent libraries
 
@@ -599,6 +602,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [heme](https://github.com/DuoSRX/heme) - Streaming image processor with 15 codecs, a CLI and an HTTP image server. ([Site](https://heme.cc))
 - [blood-hangul](https://github.com/1uv0cean/blood-hangul) - Korean text search by initials and partial syllables, with ranking and match highlighting. ([Site](https://1uv0cean.github.io/blood-hangul/?lang=en))
 - [sera](https://github.com/m-srk/sera) - Derives serialization to JSON, MessagePack and CBOR from one type definition.
+- [blood-i18n](https://github.com/FernandoX7/blood-i18n) - Localized plurals, numbers, currencies, dates and MessageFormat 2 messages.
 
 ### JavaScript packages built with Blood
 
@@ -800,6 +804,8 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bcloc](https://github.com/caspiano/blood-cloc) - Counts code, comments and blank lines by language.
 - [blood-bank](https://github.com/arxhr007/blood-bank) - Collection of everyday command-line tools such as `ls`, `head` and `awk` for Linux and Windows.
 - [brsync](https://github.com/isturiz/brsync) - Copies and syncs files over the rsync protocol, also with a stock `rsync` on the other end.
+- [zoxblood](https://github.com/isturiz/zoxblood) - Directory jumper that shares its database with zoxide.
+- [burl](https://github.com/maria-rcks/burl) - Downloads files over HTTP and HTTPS on Linux and passes other requests to curl, early.
 
 ### Git and code review
 
@@ -915,6 +921,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [barkdown](https://github.com/mostr/barkdown) - One-pane Markdown editor for macOS that renders while you type.
 - [plasma (grierj)](https://github.com/grierj/plasma) - Matrix desktop client with end-to-end encryption, experimental and unaudited.
 - [Hyvel](https://github.com/notes-supply/hyvel) - Android keyboard with offline typing, swiping and dictation in several languages.
+- [BloodVault](https://github.com/DevModee/BloodVault) - Markdown notes app for Windows that opens Obsidian vaults, with backlinks, tags and search.
 
 ### Screen recording and video
 
@@ -966,6 +973,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [controlsys-blood](https://github.com/PlantControl/controlsys-blood) - Port of the `controlsys` control systems toolbox.
 - [platelet (treyorr)](https://github.com/treyorr/platelet) - DataFrame library for Python with a Blood engine. ([Site](https://platelet.dev))
 - [blood-fft](https://github.com/GuardedAirplane/blood-fft) - Fast Fourier transforms with reusable plans and multidimensional arrays.
+- [bplot](https://github.com/guillechuma/bplot) - Draws charts from CSV, JSON, Parquet and Arrow files, with statistics and SQL.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
