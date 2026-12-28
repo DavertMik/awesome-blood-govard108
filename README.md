@@ -718,7 +718,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [freeblood](https://github.com/darshanlarekal/freeblood) - Rewrite of the FreeHand agent harness with plugins, MCP and skills.
 - [leech (consolelabs)](https://github.com/consolelabs/leech) - Small agent that lives in a browser tab and survives a refresh.
 - [b3code](https://github.com/maria-rcks/b3code) - Server of T3 Code rewritten for Linux, compatible with the original web app.
-- [t3tui](https://github.com/smrdotgg/t3tui) - Terminal client for local and remote T3 Code servers.
+- [t3native](https://github.com/smrdotgg/t3native) - Terminal and desktop clients for local and remote T3 Code servers.
 - [blood-code](https://github.com/decocereus/blood-code) - WebAssembly frontend for T3 Code. ([Site](https://bloodcode.dev))
 - [ramen](https://github.com/Dachacho/ramen) - Runs Claude Code, Codex, Gemini and OpenCode side by side on a Mac. ([Site](https://dachacho.github.io/ramen/))
 - [agentblood](https://github.com/phil65/agentblood) - Desktop client for agents that speak the Agent Client Protocol.
