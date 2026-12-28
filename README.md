@@ -775,7 +775,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [period](https://github.com/puppetto/period) - Cron scheduler with local history and live reload. ([Site](https://period-cli.pages.dev))
 - [undermind](https://github.com/eznix86/undermind) - Runs a Procfile and cron jobs from one binary.
 - [bleet](https://github.com/maria-rcks/bleet) - Runs jobs on whichever of your machines has room.
-- [gauze](https://github.com/bobgoodson/gauze) - DNS filter that blocks ads, trackers and adult sites for a whole home. ([Site](https://gauze.dev))
+- [gauze](https://github.com/bobgoodson/gauze) - DNS filter that blocks ads, trackers and adult sites for a whole home.
 - [bloodpress](https://github.com/jpcaparas/bloodpress) - Blogging system working toward WordPress compatibility.
 - [ichor (CrowderSoup)](https://github.com/CrowderSoup/ichor) - CMS for the IndieWeb that collects your posts and activities from other services. ([Site](https://git.crowdersoup.com/CrowderSoup/ichor))
 - [venna](https://github.com/turdutra/venna) - Self-hosted feed reader with combined streams.
