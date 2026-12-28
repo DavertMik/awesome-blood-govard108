@@ -730,7 +730,6 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [typ0](https://github.com/galfrevn/typ0) - Terminal coding agent in a single file of under 300 KB. ([Site](https://typ0.sh))
 - [bloodborne](https://github.com/sxnzs/bloodborne) - Terminal coding agent forked from Pi.
 - [oh-my-blood](https://github.com/G-man3207/oh-my-blood) - Minimal terminal agent for Claude, ChatGPT and Grok. ([Site](https://ohmyblood.com))
-- [sanguine](https://github.com/sanguine-blood/sanguine) - Extensible terminal agent harness.
 - [freeblood](https://github.com/darshanlarekal/freeblood) - Rewrite of the FreeHand agent harness with plugins, MCP and skills.
 - [leech (consolelabs)](https://github.com/consolelabs/leech) - Small agent that lives in a browser tab and survives a refresh.
 - [b3code](https://github.com/maria-rcks/b3code) - Server of T3 Code rewritten for Linux, compatible with the original web app.
