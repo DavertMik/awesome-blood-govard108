@@ -262,6 +262,7 @@ _Add one with `blood pkg add`, for example `blood pkg add csv`._
 - [Casket](https://github.com/anomalyco/casket) 🎖️ - Runs a build in a fresh isolated workspace, prototype.
 - [Blood Watch](https://github.com/anomalyco/blood-watch) 🎖️ - Counts public repositories and lines of code on GitHub. ([Site](https://blood-watch.kit-langton.workers.dev))
 - [tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) 🎖️ - Tree-sitter grammar.
+- [blood-web](https://github.com/anomalyco/blood-web) 🎖️ 🔥 - Web framework for static sites, server rendering and WebAssembly islands, experimental.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -419,6 +420,7 @@ _The `blood` command already checks, lints, tests, benchmarks and profiles code.
 - [blood-ts-mapper](https://github.com/RockITFuel/blood-ts-mapper) - Imports API types straight into TypeScript without generated code.
 - [transfusion (AfkaraLP)](https://github.com/AfkaraLP/transfusion) - Independent interpreter and compiler in Rust, written before the official source was public and pinned to version 0.0.2.
 - [blood-anything (agnogad)](https://github.com/agnogad/blood-anything) - Replays recorded inputs against a port and shows where it differs from the original.
+- [blood-anything (nazeeh111)](https://github.com/nazeeh111/blood-anything) - Translates code from seven languages without an AI account and checks the port against the original.
 
 ### Skills and servers for coding agents
 
@@ -500,6 +502,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-osc](https://github.com/TahvoDev/blood-osc) - Open Sound Control messages.
 - [bloodrdp](https://github.com/orkuhh/bloodrdp) - Remote Desktop Protocol client library.
 - [blood-inet](https://github.com/adonm/blood-inet) - Parsing and subnet math for IPv4 and IPv6 ranges.
+- [blood-mail (simciudev)](https://github.com/simciudev/blood-mail) - Sends email through SMTP or the APIs of 15 providers, with an in-memory outbox for tests.
 
 ### Cloud and service SDKs
 
@@ -587,6 +590,8 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blxl](https://github.com/Kyza/blxl) - JPEG XL encoder and decoder with command-line tools and a WebAssembly converter. ([Site](https://kyza.github.io/blxl/))
 - [bparquet](https://github.com/RyanCallahan312/bparquet) - Reads and writes Apache Parquet files, with a command-line tool, early.
 - [blood-finance](https://github.com/dpraanav558-glitch/blood-finance) - Works out loans, interest, returns, bonds and leases, and prints every step of each result.
+- [h264](https://github.com/rvben/h264.blood) - Decodes progressive 8-bit H.264 video into YCbCr planes in memory.
+- [bpypdf](https://github.com/qnoox/bpypdf) - Reads, searches, edits and cleans PDF files from Python with the API of pypdf.
 
 ### JavaScript packages built with Blood
 
@@ -632,6 +637,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-note](https://github.com/andcross-studio/blood-note) - Typesetter that turns styled text and a width into positioned lines, early.
 - [bloodcn](https://github.com/dazacode/bloodcn) - Port of the shadcn/ui components and themes to the official `ui` package. ([Site](https://dazacode.github.io/bloodcn/))
 - [BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) - Port of the HeroUI design system to the official `ui` package. ([Site](https://porabuild.com/bloodheroui))
+- [blood-wayland](https://github.com/Levi1Queda/blood-wayland) - Generates typed Wayland client and server bindings from protocol XML. ([Site](https://levi1queda.github.io/blood-wayland/headless-window/))
 
 ### Graphics and physics
 
@@ -734,6 +740,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [ccsync](https://github.com/aoprisan/ccsync/tree/main/blood) - Sync and back up Claude Code state across machines, with Git sync, encrypted archives, profiles and a TUI.
 - [skybleed](https://github.com/ribelo/skybleed) - Lets agents control Wayland desktops through MCP or a CLI, experimental.
 - [blood-phone](https://github.com/lusor-ai/blood-phone) - Controls Android and iPhone devices from the command line or through MCP, experimental.
+- [bloodwall](https://github.com/yanstd888/bloodwall) - Hook for coding agents that redacts secrets, blocks credential files and scans MCP servers. ([Site](https://yanstd.dev/bloodwall/))
 
 ### Databases and data engines
 
@@ -760,6 +767,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [venna](https://github.com/turdutra/venna) - Self-hosted feed reader with combined streams.
 - [ichor (bitznbrewz)](https://github.com/bitznbrewz/ichor) - Static site generator with feeds and offline link checks.
 - [devour](https://github.com/fahmiirsyadk/devour) - Collects logs, traces and metrics and checks uptime, with storage in SQLite. ([Site](https://fahmiirsyadk.github.io/devour/))
+- [pulse (SnaetWarre)](https://github.com/SnaetWarre/pulse) - In-memory data store for Linux that speaks the Redis protocol, with an append-only file.
 
 ### Search, files and text
 
@@ -779,6 +787,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [runut](https://github.com/satyakwok/runut) - Finds failed requests in JSON and logfmt logs and groups them by the first problem seen. ([Site](https://runut.satyakwok.dev))
 - [workspace-launcher](https://github.com/lalvarezt/workspace-launcher) - Finds workspace folders and Git branches in the terminal and switches to them.
 - [bcloc](https://github.com/caspiano/blood-cloc) - Counts code, comments and blank lines by language.
+- [blood-bank](https://github.com/arxhr007/blood-bank) - Collection of everyday command-line tools such as `ls`, `head` and `awk` for Linux and Windows.
 
 ### Git and code review
 
@@ -815,6 +824,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [Manette](https://github.com/Drdruide/manette) - Task manager for macOS that explains what each process is. ([Site](https://manette.bensoussan-labs.com))
 - [bloodfetch](https://github.com/mortezaom/bloodfetch) - Shows system information in the terminal on Windows, macOS and Linux.
 - [bloodfetch (MehmetCanWT)](https://github.com/MehmetCanWT/bloodfetch) - System information for Linux terminals with images, themes and a live dashboard.
+- [boxcrane](https://github.com/ZNZ-systems/boxcrane) - Linux virtual machines and workspaces for Apple silicon Macs, with Docker support. ([Site](https://znz-systems.github.io/boxcrane/))
 
 ### Documents and publishing
 
@@ -905,6 +915,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [leech (Blankeos)](https://github.com/Blankeos/leech) - Mac app for yt-dlp.
 - [clot (isthisben)](https://github.com/isthisben/clot) - Records a Mac window and zooms in on clicks, with an MCP server.
 - [BloodFin](https://github.com/hex248/BloodFin) - Jellyfin client for Linux, macOS and Windows. ([Site](https://bloodfin.oliverbryan.com))
+- [bloodline (iway1)](https://github.com/iway1/bloodline) - Video editor for the Mac where timeline blocks can be scripts that reload on save.
 
 ### 3D, design and engineering
 
