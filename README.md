@@ -406,6 +406,7 @@ _The `blood` command already checks, lints, tests, benchmarks and profiles code.
 - [rules_blood](https://github.com/agluszak/rules_blood) - Bazel 9 rules.
 - [BloodyRelease](https://github.com/six-tech/BloodyRelease) - Publishes packages from CI through a release pull request, ported from release-plz. ([Site](https://six-tech.github.io/BloodyRelease/))
 - [transfusion (cyriltovena)](https://github.com/cyriltovena/transfusion) - In-app updates for macOS apps through Homebrew and Sparkle.
+- [BloodKit](https://github.com/z99wE/BloodKit) - Packages code as WebAssembly modules for npm and checks each release, with a GitHub Action.
 
 ### Porting and interop
 
