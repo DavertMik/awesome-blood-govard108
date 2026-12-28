@@ -376,6 +376,7 @@ _The official repository has [setup guides](https://github.com/anomalyco/blood/b
 - [blood-mono](https://github.com/robinbraemer/blood-mono) - Font that highlights code by itself, without JavaScript. ([Site](https://robinbraemer.github.io/blood-mono/))
 - [Blood-Ide](https://github.com/anartz/Blood-Ide) - Fleam, a desktop editor that checks, tests, runs and debugs projects, written in Blood.
 - [blood-textmate](https://github.com/anomalyco/blood-textmate) 🎖️ - TextMate grammar for VS Code and compatible highlighters.
+- [blood-theme](https://github.com/orls0xF/blood-theme) - Color themes for editors, terminals and coding agents, unofficial.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -472,6 +473,8 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [vein (psnwd)](https://github.com/psnwd/vein) - HTTP framework with typed inputs, middleware, sessions, WebSockets and HTTP/2.
 - [Kardio](https://github.com/dzmitrys-dev/kardio) - Pre-alpha web framework with an HTTP server, app scaffolding, code generators and contract checks that suggest patches.
 - [blust](https://github.com/amragaey/blust) - Small web framework with an API modeled on Express. ([Site](https://blust.dev))
+- [Youngblood](https://github.com/withyoungblood/youngblood) - Full-stack framework that generates web pages, a JSON API, MCP tools and native apps.
+- [Scarlit](https://github.com/RazanTandan/scarlit) - Turns a short source file into an interactive data app, inspired by Streamlit.
 
 ### Authentication
 
@@ -570,6 +573,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-cages](https://github.com/build-on-blood/blood-cages) - Input, spending, rate and tool-call checks as C libraries that have no system access.
 - [marrow (codepawl)](https://github.com/codepawl/marrow) - Tensors, autograd, neural networks and tokenizers with a PyTorch-like API and `.pt2` loading.
 - [hemera](https://github.com/aahmed-se/hemera) - Tensor and autograd engine with a Python API and optional GPU backends.
+- [BloodSpark](https://github.com/gl00mt1t4n/bloodspark) - Tensors, autograd and neural networks with arena memory and AVX2 kernels.
 
 ### Data formats and text
 
@@ -792,6 +796,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [pulse (SnaetWarre)](https://github.com/SnaetWarre/pulse) - In-memory data store for Linux that speaks the Redis protocol, with an append-only file.
 - [bloodfrost](https://github.com/getbloodfrost/bloodfrost) - Gateway to OpenAI-compatible language model APIs with failover, team accounts, budgets and an admin console.
 - [hematite](https://github.com/Psycarlo/hematite) - Esplora and Electrum server that indexes blocks from Bitcoin Core, experimental.
+- [bloodbox](https://github.com/tonychang04/bloodbox) - Sandboxes for AI agents in Firecracker microVMs, experimental, with Rust and Blood versions.
 
 ### Search, files and text
 
@@ -874,6 +879,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [Blood Office](https://github.com/saboorsarem/Blood-Office) - Office suite for Windows that edits documents, spreadsheets and slides. ([Site](https://saboorsarem.github.io/Blood-Office/))
 - [pdfblood](https://github.com/ohernandezdev/pdfblood) - Extracts Markdown and tables from PDFs, and merges, splits and fills them.
 - [hemogram (lucianfialho)](https://github.com/lucianfialho/hemogram) - Draws flowcharts in a subset of Mermaid syntax as SVG. ([Site](https://lucianfialho.github.io/hemogram/))
+- [Bloodling](https://github.com/Mamdouh66/bloodling) - Converts office documents, web pages and emails to Markdown, HTML or JSON, modeled on Docling.
 
 ### Terminals
 
@@ -1057,6 +1063,8 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [Visual Blood](https://github.com/f-hq/visualblood) - Interpreter and native compiler for VBA, VB6 and VBScript. ([Site](https://vb.f-office.org))
 - [blood-quickjs](https://github.com/benallfree/blood-quickjs) - Port of the QuickJS JavaScript engine for embedding, with a `qjs` command.
 - [bloody-wasm](https://github.com/evacchi/bloody-wasm) - WebAssembly 2.0 runtime with WASI preview 1, an interpreter and a JIT compiler.
+- [hemobyte](https://github.com/Mvrxel/hemobyte) - JavaScript engine for running agent code with execution limits. ([Site](https://hemobyte.dev))
+- [Branelift](https://github.com/Joseluk/branelift) - Port of the Cranelift code generator for x86-64 and AArch64, with JIT and object output.
 
 ### Operating systems and emulators
 
