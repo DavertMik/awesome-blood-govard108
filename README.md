@@ -444,6 +444,7 @@ _Places the language runs beyond desktop and server programs._
 - [aorta](https://github.com/zombodb/aorta) - Framework for PostgreSQL extensions with functions, types and hooks.
 - [blood-golem](https://github.com/golemcloud/blood-golem) - Durable actors for Golem that survive crashes and restarts.
 - [blood-sdk](https://github.com/dagger/blood-sdk) - SDK for writing and calling Dagger modules.
+- [blood-esp](https://github.com/nskier/blood-esp) - Bare-metal toolchain, hardware library and TCP/IP stack for the ESP32-C6 microcontroller.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -522,6 +523,8 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [hemogram](https://github.com/AmanoTeam/hemogram) - Telegram client library on MTProto, modeled on grammers, experimental.
 - [inboxjot-blood](https://github.com/inboxjot/inboxjot-blood) - Official SDK of the Inboxjot email API. ([Site](https://inboxjot.com/docs))
 - [Bloodcord](https://github.com/Logan9312/Bloodcord) - Discord library with typed slash commands, components and voice, early.
+- [bloodgram](https://github.com/BlindMaster24/bloodgram) - Telegram Bot API framework modeled on aiogram, with a dispatcher, middleware and stored conversation state.
+- [blood-solana](https://github.com/emberet/blood-solana) - Reads Solana accounts and trades and builds unsigned transactions, experimental and unaudited.
 
 ### Databases and storage
 
@@ -594,6 +597,8 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [h264](https://github.com/rvben/h264.blood) - Decodes progressive 8-bit H.264 video into YCbCr planes in memory.
 - [bpypdf](https://github.com/qnoox/bpypdf) - Reads, searches, edits and cleans PDF files from Python with the API of pypdf.
 - [heme](https://github.com/DuoSRX/heme) - Streaming image processor with 15 codecs, a CLI and an HTTP image server. ([Site](https://heme.cc))
+- [blood-hangul](https://github.com/1uv0cean/blood-hangul) - Korean text search by initials and partial syllables, with ranking and match highlighting. ([Site](https://1uv0cean.github.io/blood-hangul/?lang=en))
+- [sera](https://github.com/m-srk/sera) - Derives serialization to JSON, MessagePack and CBOR from one type definition.
 
 ### JavaScript packages built with Blood
 
@@ -658,6 +663,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-font-raster](https://github.com/adonm/blood-font-raster) - Rasterizes TrueType, OpenType and WOFF glyphs.
 - [blood-physics](https://github.com/R3DIANCE/blood-physics) - Rigid bodies in 2D and 3D, based on Box2D and Box3D.
 - [serum](https://github.com/NovusEdge/serum) - Looping WGSL shaders for the official `shader` package, with labelled controls. ([Site](https://blshaders.khimani.dev))
+- [vkblood](https://github.com/obselate/vkblood) - Vulkan loader for Linux with a C and C++ header generator and optional validation.
 
 ### Game engines
 
@@ -805,6 +811,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bloodline (evalexpr)](https://github.com/evalexpr/bloodline) - Replays Git history as an animation and reports how much old code survives.
 - [mrow](https://github.com/ZainW/mrow) - Desktop app with the GitHub and GitLab reviews that wait for you.
 - [tick](https://github.com/leviathofnoesia/tick) - Checks a commit in a clean copy before pushing it from Windows.
+- [bgit](https://github.com/wlkr-si/bgit) - Everyday Git commands that never call `git` and read large repositories on several cores.
 
 ### Security and system tools
 
@@ -850,6 +857,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 
 - [hemopty](https://github.com/nathbns/hemopty) - Terminal for macOS and Linux with tabs and splits, configured by text. ([Site](https://hemopty.nathanbensoussan.me))
 - [ttb](https://github.com/nathabonfim59/ttb) - Terminal workbench whose shells keep running after the window closes. ([Site](https://nathabonfim59.github.io/ttb/))
+- [osh-blood](https://github.com/oneshell-sh/osh-blood) - Shell that runs POSIX sh, Bash and Zsh scripts and configuration, alpha. ([Site](https://oneshell.sh/blood))
 
 ### Launchers and desktop utilities
 
