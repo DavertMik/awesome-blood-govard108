@@ -434,6 +434,7 @@ _The `blood` command already checks, lints, tests, benchmarks and profiles code.
 - [PyBlood](https://github.com/kkollsga/pyblood) - Builds, binds and packages libraries for Python, with typed bindings and wheels, pre-alpha.
 - [winui.blood](https://github.com/shanselman/winui.blood) - Samples and reusable code for WinUI 3, WinRT, COM and Win32 apps on Windows.
 - [bloodpact](https://github.com/MylesBorins/bloodpact) - Node-API bindings and a CLI for building, testing and publishing native Node.js extensions.
+- [Bloodline (mjrusso)](https://github.com/mjrusso/bloodline) - Compiles and runs programs from Elixir in separate processes, with a terminal emulator.
 
 ### Skills and servers for coding agents
 
@@ -524,6 +525,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [bloodrdp](https://github.com/orkuhh/bloodrdp) - Remote Desktop Protocol client library.
 - [blood-inet](https://github.com/adonm/blood-inet) - Parsing and subnet math for IPv4 and IPv6 ranges.
 - [blood-mail (simciudev)](https://github.com/simciudev/blood-mail) - Sends email through SMTP or the APIs of 15 providers, with an in-memory outbox for tests.
+- [serial.blood](https://github.com/Wobi848/serial.blood) - Opens, configures, reads and lists serial ports on Linux without C code, pre-alpha.
 
 ### Cloud and service SDKs
 
@@ -631,6 +633,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [glotte](https://github.com/elcoosp/glotte) - Internationalization with CLDR locale data, MessageFormat 2, plurals, collation and date and number formatting.
 - [blood-jsonschema](https://github.com/Miskoto/blood-jsonschema) - JSON Schema draft 2020-12 validator that reports where each violation is.
 - [hematex](https://github.com/Aryan-Poonacha/hematex) - Port of KaTeX that renders TeX maths to HTML and MathML, with a Python package. ([Site](https://aryan-poonacha.github.io/hematex/))
+- [blood-json-patch](https://github.com/Zul-Qarnain/blood-json-patch) - JSON Patch, Merge Patch and Pointer, with patch generation from two documents.
 
 ### JavaScript packages built with Blood
 
@@ -646,6 +649,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [bloodpack](https://github.com/ananjaemin/bloodpack) - React Native bundler with Fast Refresh that runs without Node.js.
 - [bloodterm (luiscleto)](https://github.com/luiscleto/bloodterm) - Touch-first terminal component for web pages. ([Site](https://cleto.dev/bloodterm/))
 - [blood-vad](https://github.com/y0u-0/blood-vad) - Detects speech in audio with the Silero model, in WebAssembly or as a native library.
+- [blood-flow](https://github.com/cgrunewald/blood-flow) - Interactive node diagrams with an interface modeled on React Flow, early. ([Site](https://cgrunewald.github.io/blood-flow/))
 
 ### Command line and terminal UI
 
@@ -773,6 +777,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [blood-infer](https://github.com/socialitehermit/blood-infer) - Runs Llama, Qwen2 and Qwen3 GGUF models on the CPU from the command line.
 - [BloodLFM](https://github.com/shanmukh05/BloodLFM) - Runs the LFM3-1.7B model on the CPU with an HTTP server and web interface.
 - [blood-stt](https://github.com/forktheseguys/blood-stt) - Offline speech recognition with TinyASR, Cohere Transcribe, Parakeet, Whisper and Canary models.
+- [whisper.blood](https://github.com/Heman10x-NGU/whisper.blood) - Offline English speech recognition with Whisper models on Apple silicon through Metal.
 
 ### Coding agents and agent tools
 
@@ -816,6 +821,8 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [sic](https://github.com/sickerine/sic) - Search engine for words and meaning that follows the Meilisearch API, experimental.
 - [Monodons](https://github.com/Resplendent-Data/monodons) - Embedded analytical SQL engine for Parquet and Arrow with a DuckDB-style Python interface, preview. ([Site](https://monodons.com))
 - [firnDB](https://github.com/kamn/firnDB) - Immutable fact database in one file, with Datalog queries and past states, early.
+- [bqlite](https://github.com/misaka9981/bqlite) - SQL database and shell that share files with SQLite, made for learning, macOS only.
+- [BloodHouse](https://github.com/sdairs/bloodhouse) - Experimental port of ClickHouse written by AI agents, not meant for production.
 
 ### Servers and self-hosting
 
@@ -997,6 +1004,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [goblin](https://github.com/ddombrow/goblin) - Modal terminal editor with the keys of Helix and plugins in Roc, early.
 - [bvim](https://github.com/qapquiz/bvim) - Modal terminal editor inspired by Neovim, with a fuzzy picker, language server client and built-in terminal.
 - [bleedhix](https://github.com/kulmicas/bleedhix) - Modal terminal editor for macOS and Linux with the keys of Helix.
+- [encre](https://github.com/MaxDbll/encre) - Terminal Markdown editor that formats while you type, with familiar shortcuts and mouse support.
 
 ### Screen recording and video
 
