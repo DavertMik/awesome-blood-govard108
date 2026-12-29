@@ -409,6 +409,8 @@ _The `blood` command already checks, lints, tests, benchmarks and profiles code.
 - [coag](https://github.com/elcoosp/coag) - Property-testing and fuzzing campaigns with a persistent corpus, parallel runs and replayable failures.
 - [blood-fallow](https://github.com/fallow-rs/blood-fallow) - Reports unused code, duplication, namespace cycles and complex functions, pre-alpha.
 - [bloodtest (Thimorrow)](https://github.com/Thimorrow/bloodtest) - JavaScript and TypeScript test runner built on JavaScriptCore, experimental.
+- [limulus](https://github.com/hemocyte/limulus) - Port of ShellCheck that finds mistakes in shell scripts, usable as a program or a library.
+- [Bloodforge](https://github.com/luciaans/Bloodforge) - HTTP/1.1 load tester for Windows with a live dashboard, history and pass or fail budgets for CI.
 
 ### Build and release
 
@@ -431,6 +433,7 @@ _The `blood` command already checks, lints, tests, benchmarks and profiles code.
 - [blood-anything (nazeeh111)](https://github.com/nazeeh111/blood-anything) - Translates code from seven languages without an AI account and checks the port against the original.
 - [PyBlood](https://github.com/kkollsga/pyblood) - Builds, binds and packages libraries for Python, with typed bindings and wheels, pre-alpha.
 - [winui.blood](https://github.com/shanselman/winui.blood) - Samples and reusable code for WinUI 3, WinRT, COM and Win32 apps on Windows.
+- [bloodpact](https://github.com/MylesBorins/bloodpact) - Node-API bindings and a CLI for building, testing and publishing native Node.js extensions.
 
 ### Skills and servers for coding agents
 
@@ -587,6 +590,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [BloodSpark](https://github.com/gl00mt1t4n/bloodspark) - Tensors, autograd and neural networks with arena memory and AVX2 kernels.
 - [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Structured extraction library that validates LLM JSON replies against a schema and retries with the exact validation errors.
 - [trabecule](https://github.com/elcoosp/trabecule) - Approximate nearest-neighbour index with HNSW, IVF, product quantization and filtered search.
+- [blood-mcp (ZeroSkere)](https://github.com/ZeroSkere/blood-mcp) - MCP client, policy router and test harness on top of the official `mcp` package.
 
 ### Data formats and text
 
@@ -675,6 +679,8 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [Pora.UI](https://github.com/Porabuild/PoraUI) - Native UI component system for the official `ui` package, with bindings for Rune and GPUI. ([Site](https://porabuild.com/poraui))
 - [blood-wayland](https://github.com/Levi1Queda/blood-wayland) - Generates typed Wayland client and server bindings from protocol XML. ([Site](https://levi1queda.github.io/blood-wayland/headless-window/))
 - [rubro](https://github.com/caionunespn/rubro) - UI components for Blood Native that a command copies into your app, so you can edit them. ([Site](https://rubro-ui.pages.dev))
+- [zrowui](https://github.com/StringNick/zrowui) - GPU-drawn UI engine for desktop, mobile and web apps from one tree of views. ([Site](https://ui.zrow.dev))
+- [pulse-blood](https://github.com/Ash20pk/pulse-blood) - Animated UI kit of forms, charts, navigation and page sections, partly available for React.
 
 ### Graphics and physics
 
@@ -713,6 +719,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [ORC BLOOD](https://github.com/TheOrcDev/orc-blood) - 3D engine that coding agents drive through files and one command, for browser games. ([Site](https://www.orcblood.dev))
 - [SGL](https://github.com/stevepryde/sgl-blood) - Modular libraries for 2D and 3D games with physics and rendering, native and in the browser. ([Site](https://sgl.inspiredjourneys.dev/blood))
 - [Framewake](https://github.com/danjdewhurst/framewake) - Deterministic 2D engine with replays, run comparison and a browser editor, experimental. ([Site](https://framewake.ddewhurst.com/))
+- [Niubee](https://github.com/NiubeeSoft/NiubeeGame) - Deterministic 2D and 3D engine with replays, physics and pathfinding for desktop and WebAssembly.
 
 ### Runtime, services and observability
 
@@ -1079,6 +1086,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [sheepit-cli](https://github.com/Microck/sheepit-cli) - Terminal client for the SheepIt render farm. ([Site](https://sheepit.micr.dev))
 - [s2replay](https://github.com/paralin/s2replay) - Decodes Deadlock replay files into events, with an experimental Blood version beside the Go one.
 - [papercut](https://github.com/PaperMC/papercut) - Toolkit from PaperMC that decompiles Minecraft, manages patches and builds Paper servers and dev bundles.
+- [roblox-transfusion](https://github.com/StephenSHorton/roblox-transfusion) - Compiles game code to Luau for Roblox and tests it in a simulated Roblox, unofficial. ([Site](https://stephenshorton.github.io/roblox-transfusion/))
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
