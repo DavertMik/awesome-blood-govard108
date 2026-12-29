@@ -480,6 +480,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [Scarlit](https://github.com/RazanTandan/scarlit) - Turns a short source file into an interactive data app, inspired by Streamlit.
 - [Platelix](https://github.com/kiranvm143/platelix) - Experimental UI framework for WebAssembly apps with components, forms, pages and offline support. ([Site](https://kiranvm143.github.io/platelix/))
 - [pulse (simonepelosi)](https://github.com/simonepelosi/pulse) - HTTP web framework with typed errors, dependency injection, in-memory testing and optional OpenAPI documents. ([Site](https://simonepelosi.github.io/pulse/))
+- [VeinJs](https://github.com/tsiresymila1/vein) - Full-stack framework with JSX, server actions and client components in WebAssembly, pre-alpha. ([Site](https://veinjs.vercel.app))
 
 ### Authentication
 
@@ -707,6 +708,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [Vein Engine](https://github.com/khalilelghoul01/vein-engine) - 2D and 3D engine for macOS with an editor that people and agents share.
 - [ORC BLOOD](https://github.com/TheOrcDev/orc-blood) - 3D engine that coding agents drive through files and one command, for browser games. ([Site](https://www.orcblood.dev))
 - [SGL](https://github.com/stevepryde/sgl-blood) - Modular libraries for 2D and 3D games with physics and rendering, native and in the browser. ([Site](https://sgl.inspiredjourneys.dev/blood))
+- [Framewake](https://github.com/danjdewhurst/framewake) - Deterministic 2D engine with replays, run comparison and a browser editor, experimental. ([Site](https://framewake.ddewhurst.com/))
 
 ### Runtime, services and observability
 
@@ -739,6 +741,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [orlok](https://github.com/husseymarcos/orlok) - Drives a real browser from the shell, one command at a time.
 - [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) 🔥 - Scrapes, crawls and maps sites, a rebuild of Firecrawl Local.
 - [bloodwright (Thimorrow)](https://github.com/Thimorrow/bloodwright) - Browser driver and test runner that is partly compatible with Playwright, alpha. ([Site](https://bloodwright.thimofej.de))
+- [bloodwright (collective-sw)](https://github.com/collective-sw/bloodwright) - Browser automation and testing library for Chrome with an API modeled on Playwright.
 
 ### Model inference
 
@@ -839,6 +842,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [zoxblood](https://github.com/isturiz/zoxblood) - Directory jumper that shares its database with zoxide.
 - [burl](https://github.com/maria-rcks/burl) - Downloads files over HTTP and HTTPS on Linux and passes other requests to curl, early.
 - [blsd](https://github.com/stolinski/blsd) - Directory listing with colors and icons, a replacement for lsd.
+- [bfff](https://github.com/ManzoliW/bfff) - Typo-resistant file finder and text search with an MCP server, ported from the fff search core.
 
 ### Git and code review
 
@@ -900,6 +904,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [pdfblood](https://github.com/ohernandezdev/pdfblood) - Extracts Markdown and tables from PDFs, and merges, splits and fills them.
 - [hemogram (lucianfialho)](https://github.com/lucianfialho/hemogram) - Draws flowcharts in a subset of Mermaid syntax as SVG. ([Site](https://lucianfialho.github.io/hemogram/))
 - [Bloodling](https://github.com/Mamdouh66/bloodling) - Converts office documents, web pages and emails to Markdown, HTML or JSON, modeled on Docling.
+- [Tensei](https://github.com/saral-gupta7/tensei) - PDF reader and annotator for Apple silicon Macs with Vim keys. ([Site](https://tensei.srlgpta.xyz))
 
 ### Terminals
 
@@ -933,6 +938,8 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [ShareX Blood](https://github.com/ShareX/ShareX-Blood) - ShareX tools rewritten as standalone programs, from the ShareX team, experimental.
 - [Blood Bar](https://github.com/tuancookiez-hub/blood-bar) - Taskbar for Windows 11 with a liquid look, search, clipboard history and window layouts.
 - [Counterscroll](https://github.com/dmmulroy/counterscroll) - Reverses mouse wheel scrolling on macOS while the trackpad keeps natural scrolling.
+- [BloodToys](https://github.com/HughNonymous/BloodToys) - PowerToys and TranslucentTB utilities rebuilt as one app for Windows 11.
+- [Sangui](https://github.com/sw1ftin/sangui) - Hyprland desktop shell with a panel, start menu, screen capture and plugins, experimental.
 
 ### Disk and file managers
 
@@ -1018,6 +1025,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [Bloodsynth](https://github.com/LordEmonad/bloodsynth) - Sound design studio for Apple silicon Macs that builds editable sounds from a description, pre-alpha.
 - [Bloodprint](https://github.com/Sheraff/bloodprint) - Port of Chromaprint that makes AcoustID audio fingerprints and replaces the `fpcalc` command.
 - [Crinkle](https://github.com/aaditagrawal/crinkle) - Music player for Navidrome servers on Linux and macOS, with lyrics and playback on several devices.
+- [Bloodamp](https://github.com/sithtoast/bloodamp) - Music and video player for the terminal or a window, with its own decoders.
 
 ### Science
 
