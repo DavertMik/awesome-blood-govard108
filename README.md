@@ -264,6 +264,7 @@ _Add one with `blood pkg add`, for example `blood pkg add csv`._
 - [tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) 🎖️ - Tree-sitter grammar.
 - [blood-web](https://github.com/anomalyco/blood-web) 🎖️ 🔥 - Web framework for static sites, server rendering and WebAssembly islands, experimental.
 - [blood-discord-bot](https://github.com/anomalyco/blood-discord-bot) 🎖️ - MCP server that lets agents read and manage Discord servers, with three permission tiers.
+- [Switchblade](https://github.com/anomalyco/switchblade) 🎖️ 🔥 - Keyboard launcher for macOS, Windows and Linux with file search and clipboard history. ([Site](https://anoma.ly/switchblade/))
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -476,6 +477,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blust](https://github.com/amragaey/blust) - Small web framework with an API modeled on Express. ([Site](https://blust.dev))
 - [Youngblood](https://github.com/withyoungblood/youngblood) - Full-stack framework that generates web pages, a JSON API, MCP tools and native apps.
 - [Scarlit](https://github.com/RazanTandan/scarlit) - Turns a short source file into an interactive data app, inspired by Streamlit.
+- [Platelix](https://github.com/kiranvm143/platelix) - Experimental UI framework for WebAssembly apps with components, forms, pages and offline support. ([Site](https://kiranvm143.github.io/platelix/))
 
 ### Authentication
 
@@ -748,6 +750,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [llama.blood (elberacasa)](https://github.com/elberacasa/llama.blood) - Runs GGUF language models on the CPU or in the browser, with grammar-constrained output. ([Site](https://elberacasa.github.io/llama.blood/))
 - [blood-infer](https://github.com/socialitehermit/blood-infer) - Runs Llama, Qwen2 and Qwen3 GGUF models on the CPU from the command line.
 - [BloodLFM](https://github.com/shanmukh05/BloodLFM) - Runs the LFM3-1.7B model on the CPU with an HTTP server and web interface.
+- [blood-stt](https://github.com/forktheseguys/blood-stt) - Offline speech recognition with TinyASR, Cohere Transcribe, Parakeet, Whisper and Canary models.
 
 ### Coding agents and agent tools
 
@@ -830,6 +833,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [brsync](https://github.com/isturiz/brsync) - Copies and syncs files over the rsync protocol, also with a stock `rsync` on the other end.
 - [zoxblood](https://github.com/isturiz/zoxblood) - Directory jumper that shares its database with zoxide.
 - [burl](https://github.com/maria-rcks/burl) - Downloads files over HTTP and HTTPS on Linux and passes other requests to curl, early.
+- [blsd](https://github.com/stolinski/blsd) - Directory listing with colors and icons, a replacement for lsd.
 
 ### Git and code review
 
@@ -932,6 +936,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [rune-explorer](https://github.com/p4cs-974/rune-explorer) - File manager for macOS and Linux.
 - [Vein (goamaan)](https://github.com/goamaan/Vein) - Finder alternative for macOS with a disk space map and undo.
 - [hemorrhage](https://github.com/consolelabs/hemorrhage) - Disk cleaner for the macOS terminal that follows the rules of Mole. ([Site](https://hemorrhage.console.so))
+- [Blodo](https://github.com/sogik/blodo) - File manager for Linux with search, archives and background copying.
 
 ### Productivity and communication
 
@@ -952,6 +957,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [Hyvel](https://github.com/notes-supply/hyvel) - Android keyboard with offline typing, swiping and dictation in several languages.
 - [BloodVault](https://github.com/DevModee/BloodVault) - Markdown notes app for Windows that opens Obsidian vaults, with backlinks, tags and search.
 - [Aorta](https://github.com/aarushvan/Aorta) - Native code editor for Windows and macOS with VS Code shortcuts, preview. ([Site](https://aarush.tech/Aorta/))
+- [Bloodnote](https://github.com/ahmed-dev25/bloodnote) - Markdown notes app for Windows with live preview that opens Obsidian vaults.
 
 ### Screen recording and video
 
@@ -985,6 +991,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bloodsheds](https://github.com/raythurman2386/bloodsheds) - Hydrology on elevation rasters, ported from pysheds.
 - [Koma](https://github.com/nichochar/koma) - Photo editor for macOS that coding agents can drive through MCP. ([Site](https://getkoma.pages.dev/))
 - [sculptis](https://github.com/QromaDigital/sculptis) - Turns short text scripts into 3D models, renders and drawings, on Windows and in the browser.
+- [bloody3d](https://github.com/sylvanismm/bloody3d) - Turns short scripts into solid models, measurements and studio renders, with an MCP server.
 
 ### Audio and music
 
@@ -996,6 +1003,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [Vein (AidenGeunGeun)](https://github.com/AidenGeunGeun/Vein) - Records and transcribes audio and video on Apple silicon Macs, offline after setup.
 - [retake](https://github.com/nodetool-ai/retake) - Music studio where an agent writes each song as a program. ([Site](https://nodetool.ai/retake/))
 - [luup](https://github.com/staltz/luup) - One-track looper as a CLAP audio plugin for Apple silicon Macs.
+- [Bloodsynth](https://github.com/LordEmonad/bloodsynth) - Sound design studio for Apple silicon Macs that builds editable sounds from a description, pre-alpha.
 
 ### Science
 
@@ -1087,6 +1095,8 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bloodpod](https://github.com/crbanman/bloodpod) - Bare-metal operating system for the second-generation iPod touch.
 - [bloodvm](https://github.com/Deepam02/bloodvm) - Virtual machine monitor for microVMs that speaks the Firecracker API, experimental.
 - [bloody-boy](https://github.com/Adolanium/bloody-boy) - Game Boy, Game Boy Color and Game Boy Advance emulator for Windows.
+- [BloodLoss](https://github.com/LevitateOS/bloodloss) - System tools and desktop look of a Linux distribution that an AI agent maintains. ([Site](https://levitateos.org/bloodloss/))
+- [Mitosis](https://github.com/jackoregankenny/mitosis) - MicroVM monitor that forks running Linux guests on Apple silicon Macs, unaudited.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
