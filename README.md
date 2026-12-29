@@ -407,6 +407,8 @@ _The `blood` command already checks, lints, tests, benchmarks and profiles code.
 - [blood-in-the-browser](https://github.com/blood-school/blood-in-the-browser) - Checks and tests programs in a web page with the official compiler built as WebAssembly. ([Site](https://blood.school/try/))
 - [blood-bdd](https://github.com/donvargax/blood-bdd) - Turns Gherkin feature files into ordinary tests, run in process and against the built program.
 - [coag](https://github.com/elcoosp/coag) - Property-testing and fuzzing campaigns with a persistent corpus, parallel runs and replayable failures.
+- [blood-fallow](https://github.com/fallow-rs/blood-fallow) - Reports unused code, duplication, namespace cycles and complex functions, pre-alpha.
+- [bloodtest (Thimorrow)](https://github.com/Thimorrow/bloodtest) - JavaScript and TypeScript test runner built on JavaScriptCore, experimental.
 
 ### Build and release
 
@@ -428,6 +430,7 @@ _The `blood` command already checks, lints, tests, benchmarks and profiles code.
 - [blood-anything (agnogad)](https://github.com/agnogad/blood-anything) - Replays recorded inputs against a port and shows where it differs from the original.
 - [blood-anything (nazeeh111)](https://github.com/nazeeh111/blood-anything) - Translates code from seven languages without an AI account and checks the port against the original.
 - [PyBlood](https://github.com/kkollsga/pyblood) - Builds, binds and packages libraries for Python, with typed bindings and wheels, pre-alpha.
+- [winui.blood](https://github.com/shanselman/winui.blood) - Samples and reusable code for WinUI 3, WinRT, COM and Win32 apps on Windows.
 
 ### Skills and servers for coding agents
 
@@ -622,6 +625,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [bloodpdf](https://github.com/ilyasakin/bloodpdf) - Renders HTML and CSS to PDF from a command line or an import-free WebAssembly module. ([Site](https://ilyasakin.dev/bloodpdf/))
 - [fibrine](https://github.com/elcoosp/fibrine) - CRDT library with registers, sets, counters, collaborative text, undo and range sync.
 - [glotte](https://github.com/elcoosp/glotte) - Internationalization with CLDR locale data, MessageFormat 2, plurals, collation and date and number formatting.
+- [blood-jsonschema](https://github.com/Miskoto/blood-jsonschema) - JSON Schema draft 2020-12 validator that reports where each violation is.
 
 ### JavaScript packages built with Blood
 
@@ -787,6 +791,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bloodwall](https://github.com/yanstd888/bloodwall) - Hook for coding agents that redacts secrets, blocks credential files and scans MCP servers. ([Site](https://yanstd.dev/bloodwall/))
 - [Lovablood](https://github.com/adirbenyossef/lovablood) - Builds web apps from a description on your own computer with your AI account. ([Site](https://lovablood.dev))
 - [marrow (austeane)](https://github.com/austeane/blood-marrow) - Searches past sessions of coding agents from the command line.
+- [etch](https://github.com/francogalfre/etch) - Local memory that carries decisions and fixes between coding agent sessions, pre-alpha.
 
 ### Databases and data engines
 
@@ -884,6 +889,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [Gutted](https://github.com/Stephanvs/gutted) - Reverse engineering toolkit with a disassembler and decompiler for ELF, PE and Mach-O, in development.
 - [aws-waf-simulator](https://github.com/rezigned/aws-waf-simulator) - Traces and compares AWS WAF rules in the browser without uploading them. ([Site](https://rezigned.com/aws-waf-simulator/))
 - [BloodVessel](https://github.com/z99wE/BloodVessel) - Verifies, stores and unpacks OCI container images, and hands execution to runc or crun.
+- [bleaks](https://github.com/ricardo-devis-agullo/bleaks) - Port of the betterleaks secret scanner for folders, archives and Git history.
 
 ### Documents and publishing
 
@@ -1011,6 +1017,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [Koma](https://github.com/nichochar/koma) - Photo editor for macOS that coding agents can drive through MCP. ([Site](https://getkoma.pages.dev/))
 - [sculptis](https://github.com/QromaDigital/sculptis) - Turns short text scripts into 3D models, renders and drawings, on Windows and in the browser.
 - [bloody3d](https://github.com/sylvanismm/bloody3d) - Turns short scripts into solid models, measurements and studio renders, with an MCP server.
+- [Bleed](https://github.com/R44VC0RP/bleed) - Browser design tool with layout, photo editing and shaders, for people and agents. ([Site](https://bleed.build))
 
 ### Audio and music
 
@@ -1107,6 +1114,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [Branelift](https://github.com/Joseluk/branelift) - Port of the Cranelift code generator for x86-64 and AArch64, with JIT and object output.
 - [Bloonk](https://github.com/esshka/bloonk) - Compiles Clojure syntax to readable source with types, ownership and proofs, early. ([Site](https://esshka.github.io/bloonk/))
 - [Bloom (dl-alexandre)](https://github.com/dl-alexandre/bloom) - Actor runtime and virtual machine that runs compiled Erlang modules, experimental.
+- [Ridge](https://github.com/rnbguy/ridge) - Symbolic model checker for TLA+ with a browser editor, alpha. ([Site](https://ranadeep.in/ridge/))
 
 ### Operating systems and emulators
 
