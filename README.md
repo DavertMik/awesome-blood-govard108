@@ -630,6 +630,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [fibrine](https://github.com/elcoosp/fibrine) - CRDT library with registers, sets, counters, collaborative text, undo and range sync.
 - [glotte](https://github.com/elcoosp/glotte) - Internationalization with CLDR locale data, MessageFormat 2, plurals, collation and date and number formatting.
 - [blood-jsonschema](https://github.com/Miskoto/blood-jsonschema) - JSON Schema draft 2020-12 validator that reports where each violation is.
+- [hematex](https://github.com/Aryan-Poonacha/hematex) - Port of KaTeX that renders TeX maths to HTML and MathML, with a Python package. ([Site](https://aryan-poonacha.github.io/hematex/))
 
 ### JavaScript packages built with Blood
 
@@ -681,6 +682,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [rubro](https://github.com/caionunespn/rubro) - UI components for Blood Native that a command copies into your app, so you can edit them. ([Site](https://rubro-ui.pages.dev))
 - [zrowui](https://github.com/StringNick/zrowui) - GPU-drawn UI engine for desktop, mobile and web apps from one tree of views. ([Site](https://ui.zrow.dev))
 - [pulse-blood](https://github.com/Ash20pk/pulse-blood) - Animated UI kit of forms, charts, navigation and page sections, partly available for React.
+- [SerumUI](https://github.com/rishabhx29/serumui) - Component library to copy and paste, with palettes and a browser showcase. ([Site](https://serumui.pages.dev))
 
 ### Graphics and physics
 
@@ -701,6 +703,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [serum](https://github.com/NovusEdge/serum) - Looping WGSL shaders for the official `shader` package, with labelled controls. ([Site](https://blshaders.khimani.dev))
 - [vkblood](https://github.com/obselate/vkblood) - Vulkan loader for Linux with a C and C++ header generator and optional validation.
 - [BloodKit (rastreus)](https://github.com/rastreus/bloodkit) - Metal demo for macOS with particles, a glass interface and small standalone examples.
+- [Blood Tank](https://github.com/CyrisXD/blood-tank) - Fluid simulation for PS5 consoles that run homebrew, tilted with the controller.
 
 ### Game engines
 
@@ -811,6 +814,8 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [semantic](https://github.com/upperbounds/semantic) - Queries, converts and validates RDF data from the command line.
 - [BloodLog](https://github.com/0xkernveil/BloodLog) - Streams, remaps and searches logs locally with Sigma detection rules.
 - [sic](https://github.com/sickerine/sic) - Search engine for words and meaning that follows the Meilisearch API, experimental.
+- [Monodons](https://github.com/Resplendent-Data/monodons) - Embedded analytical SQL engine for Parquet and Arrow with a DuckDB-style Python interface, preview. ([Site](https://monodons.com))
+- [firnDB](https://github.com/kamn/firnDB) - Immutable fact database in one file, with Datalog queries and past states, early.
 
 ### Servers and self-hosting
 
@@ -926,6 +931,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [osh-blood](https://github.com/oneshell-sh/osh-blood) - Shell that runs POSIX sh, Bash and Zsh scripts and configuration, alpha. ([Site](https://oneshell.sh/blood))
 - [blood-core](https://github.com/Walkercito/blood-core) - Keeps Linux terminals and coding agents running behind a small API, a rewrite of herdr-core.
 - [Bloodtty](https://github.com/zaghloulme/bloodtty) - Terminal for macOS with tabs, splits, themes, SSH support and an embeddable core. ([Site](https://bloodtty.org))
+- [brex](https://github.com/vieitesss/brex) - Linux client for the Rex terminal multiplexer with tabs, splits and floating blocks.
 
 ### Launchers and desktop utilities
 
@@ -990,6 +996,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [Hearth](https://github.com/prcastro/hearth) - Self-hosted group chat with a small server, a desktop app and voice channels, prototype.
 - [goblin](https://github.com/ddombrow/goblin) - Modal terminal editor with the keys of Helix and plugins in Roc, early.
 - [bvim](https://github.com/qapquiz/bvim) - Modal terminal editor inspired by Neovim, with a fuzzy picker, language server client and built-in terminal.
+- [bleedhix](https://github.com/kulmicas/bleedhix) - Modal terminal editor for macOS and Linux with the keys of Helix.
 
 ### Screen recording and video
 
@@ -1123,6 +1130,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [Bloonk](https://github.com/esshka/bloonk) - Compiles Clojure syntax to readable source with types, ownership and proofs, early. ([Site](https://esshka.github.io/bloonk/))
 - [Bloom (dl-alexandre)](https://github.com/dl-alexandre/bloom) - Actor runtime and virtual machine that runs compiled Erlang modules, experimental.
 - [Ridge](https://github.com/rnbguy/ridge) - Symbolic model checker for TLA+ with a browser editor, alpha. ([Site](https://ranadeep.in/ridge/))
+- [hgb](https://github.com/elcuervo/hgb) - Ahead-of-time compiler for a subset of Ruby that checks types first. ([Site](https://hgb.dev))
 
 ### Operating systems and emulators
 
