@@ -224,7 +224,6 @@ _Everything Anomaly publishes about the language. The compiler, standard library
 - [Releases](https://github.com/anomalyco/blood/releases) 🎖️ - Prebuilt compilers with checksums and upgrade notes.
 
 ### Command-line tools
-- [BloodVessel](https://github.com/z99wE/BloodVessel) - Native container engine written in Blood: content-addressed blob store, OCI image verification, streaming SHA-256, verified rootfs assembly; one 0.8 MB static binary, no daemon (MIT).
 
 - [bgrep](https://github.com/anomalyco/blood/tree/HEAD/apps/bgrep) 🎖️ - Recursive search with output compatible with ripgrep.
 - [bfd](https://github.com/anomalyco/blood/tree/HEAD/apps/bfd) 🎖️ - File finder with the interface of fd.
@@ -879,6 +878,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [boxcrane](https://github.com/ZNZ-systems/boxcrane) - Linux virtual machines and workspaces for Apple silicon Macs, with Docker support. ([Site](https://znz-systems.github.io/boxcrane/))
 - [Gutted](https://github.com/Stephanvs/gutted) - Reverse engineering toolkit with a disassembler and decompiler for ELF, PE and Mach-O, in development.
 - [aws-waf-simulator](https://github.com/rezigned/aws-waf-simulator) - Traces and compares AWS WAF rules in the browser without uploading them. ([Site](https://rezigned.com/aws-waf-simulator/))
+- [BloodVessel](https://github.com/z99wE/BloodVessel) - Verifies, stores and unpacks OCI container images, and hands execution to runc or crun.
 
 ### Documents and publishing
 
