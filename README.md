@@ -1100,7 +1100,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [php-blood](https://github.com/artisan-build/php-blood) - Experiment that reproduces PHP 8.5 behavior, quirks included.
 - [blood-fortran](https://github.com/olearycrew/blood-fortran) - Fortran compiler for x86-64 Linux.
 - [telos](https://github.com/just-be-dev/telos) - Small embeddable language with algebraic effects.
-- [nash](https://github.com/rvcas/nash) - Language and virtual machine for Cardano smart contracts.
+- [nash](https://github.com/orbistry/nash) - Language and virtual machine for Cardano smart contracts.
 - [bevm](https://github.com/mazshakibaii/bevm) - Embeddable Ethereum Virtual Machine with traces. ([Site](https://bevm.aorta.network))
 - [blood-oath (komplexkonjugat)](https://github.com/komplexkonjugat/blood-oath) - Language where every promise comes with a proof. ([Site](https://blood-oath.bloodpkgs.org/))
 - [stlaplus](https://github.com/vjeux/stlaplus) - Port of the TLA+ tools that runs without a JVM.
