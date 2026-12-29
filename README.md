@@ -1098,7 +1098,6 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [blood-oath (komplexkonjugat)](https://github.com/komplexkonjugat/blood-oath) - Language where every promise comes with a proof. ([Site](https://blood-oath.bloodpkgs.org/))
 - [stlaplus](https://github.com/vjeux/stlaplus) - Port of the TLA+ tools that runs without a JVM.
 - [slice](https://github.com/Artemis-Development-Group/slice) - Reimplementation of Soong, the Android build system.
-- [Quarz](https://github.com/cinderflaer/Quarz) - Experimental Rust compiler, formatter and linter in one binary. ([Site](https://quarz.xenoo.dev))
 - [bode](https://github.com/guychai/bode) - JavaScript engine and Node.js-compatible runtime written from scratch, pre-alpha.
 - [bless (ryuzcorp)](https://github.com/ryuzcorp/bless) - JavaScript engine and small Node.js-like runtime made for Durable Objects, early.
 - [Visual Blood](https://github.com/f-hq/visualblood) - Interpreter and native compiler for VBA, VB6 and VBScript. ([Site](https://vb.f-office.org))
