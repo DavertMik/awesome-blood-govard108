@@ -662,7 +662,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-touch-id](https://github.com/burakbuilds/blood-touch-id) - Touch ID prompt for macOS programs.
 - [blood-note](https://github.com/andcross-studio/blood-note) - Typesetter that turns styled text and a width into positioned lines, early.
 - [bloodcn](https://github.com/dazacode/bloodcn) - Port of the shadcn/ui components and themes to the official `ui` package. ([Site](https://dazacode.github.io/bloodcn/))
-- [BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) - Port of the HeroUI design system to the official `ui` package. ([Site](https://porabuild.com/bloodheroui))
+- [Pora.UI](https://github.com/Porabuild/PoraUI) - Native UI component system for the official `ui` package, with bindings for Rune and GPUI. ([Site](https://porabuild.com/poraui))
 - [blood-wayland](https://github.com/Levi1Queda/blood-wayland) - Generates typed Wayland client and server bindings from protocol XML. ([Site](https://levi1queda.github.io/blood-wayland/headless-window/))
 - [rubro](https://github.com/caionunespn/rubro) - UI components for Blood Native that a command copies into your app, so you can edit them. ([Site](https://rubro-ui.pages.dev))
 
@@ -1071,7 +1071,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bode](https://github.com/guychai/bode) - JavaScript engine and Node.js-compatible runtime written from scratch, pre-alpha.
 - [bless (ryuzcorp)](https://github.com/ryuzcorp/bless) - JavaScript engine and small Node.js-like runtime made for Durable Objects, early.
 - [Visual Blood](https://github.com/f-hq/visualblood) - Interpreter and native compiler for VBA, VB6 and VBScript. ([Site](https://vb.f-office.org))
-- [blood-quickjs](https://github.com/benallfree/blood-quickjs) - Port of the QuickJS JavaScript engine for embedding, with a `qjs` command.
+- [quickjs](https://github.com/bloodhq/quickjs) - Port of the QuickJS JavaScript engine for embedding, with a `qjs` command.
 - [bloody-wasm](https://github.com/evacchi/bloody-wasm) - WebAssembly 2.0 runtime with WASI preview 1, an interpreter and a JIT compiler.
 - [hemobyte](https://github.com/Mvrxel/hemobyte) - JavaScript engine for running agent code with execution limits. ([Site](https://hemobyte.dev))
 - [Branelift](https://github.com/Joseluk/branelift) - Port of the Cranelift code generator for x86-64 and AArch64, with JIT and object output.
