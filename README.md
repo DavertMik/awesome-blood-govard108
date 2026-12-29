@@ -706,6 +706,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-ecs](https://github.com/R3DIANCE/blood-ecs) - Entity component system. ([Site](https://r3diance.github.io/cells/p/@r3diance/ecs))
 - [Vein Engine](https://github.com/khalilelghoul01/vein-engine) - 2D and 3D engine for macOS with an editor that people and agents share.
 - [ORC BLOOD](https://github.com/TheOrcDev/orc-blood) - 3D engine that coding agents drive through files and one command, for browser games. ([Site](https://www.orcblood.dev))
+- [SGL](https://github.com/stevepryde/sgl-blood) - Modular libraries for 2D and 3D games with physics and rendering, native and in the browser. ([Site](https://sgl.inspiredjourneys.dev/blood))
 
 ### Runtime, services and observability
 
@@ -906,6 +907,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [ttb](https://github.com/nathabonfim59/ttb) - Terminal workbench whose shells keep running after the window closes. ([Site](https://nathabonfim59.github.io/ttb/))
 - [osh-blood](https://github.com/oneshell-sh/osh-blood) - Shell that runs POSIX sh, Bash and Zsh scripts and configuration, alpha. ([Site](https://oneshell.sh/blood))
 - [blood-core](https://github.com/Walkercito/blood-core) - Keeps Linux terminals and coding agents running behind a small API, a rewrite of herdr-core.
+- [Bloodtty](https://github.com/zaghloulme/bloodtty) - Terminal for macOS with tabs, splits, themes, SSH support and an embeddable core. ([Site](https://bloodtty.org))
 
 ### Launchers and desktop utilities
 
@@ -964,6 +966,10 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [BloodVault](https://github.com/DevModee/BloodVault) - Markdown notes app for Windows that opens Obsidian vaults, with backlinks, tags and search.
 - [Aorta](https://github.com/aarushvan/Aorta) - Native code editor for Windows and macOS with VS Code shortcuts, preview. ([Site](https://aarush.tech/Aorta/))
 - [Bloodnote](https://github.com/ahmed-dev25/bloodnote) - Markdown notes app for Windows with live preview that opens Obsidian vaults.
+- [Bloodstone](https://github.com/TPAteeq/bloodstone) - Opens Obsidian vaults in a native Mac app, ported from Bloodsidian, early alpha. ([Site](https://tpateeq.github.io/bloodstone/))
+- [Hearth](https://github.com/prcastro/hearth) - Self-hosted group chat with a small server, a desktop app and voice channels, prototype.
+- [goblin](https://github.com/ddombrow/goblin) - Modal terminal editor with the keys of Helix and plugins in Roc, early.
+- [bvim](https://github.com/qapquiz/bvim) - Modal terminal editor inspired by Neovim, with a fuzzy picker, language server client and built-in terminal.
 
 ### Screen recording and video
 
@@ -1011,6 +1017,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [luup](https://github.com/staltz/luup) - One-track looper as a CLAP audio plugin for Apple silicon Macs.
 - [Bloodsynth](https://github.com/LordEmonad/bloodsynth) - Sound design studio for Apple silicon Macs that builds editable sounds from a description, pre-alpha.
 - [Bloodprint](https://github.com/Sheraff/bloodprint) - Port of Chromaprint that makes AcoustID audio fingerprints and replaces the `fpcalc` command.
+- [Crinkle](https://github.com/aaditagrawal/crinkle) - Music player for Navidrome servers on Linux and macOS, with lyrics and playback on several devices.
 
 ### Science
 
@@ -1092,6 +1099,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [hemobyte](https://github.com/Mvrxel/hemobyte) - JavaScript engine for running agent code with execution limits. ([Site](https://hemobyte.dev))
 - [Branelift](https://github.com/Joseluk/branelift) - Port of the Cranelift code generator for x86-64 and AArch64, with JIT and object output.
 - [Bloonk](https://github.com/esshka/bloonk) - Compiles Clojure syntax to readable source with types, ownership and proofs, early. ([Site](https://esshka.github.io/bloonk/))
+- [Bloom (dl-alexandre)](https://github.com/dl-alexandre/bloom) - Actor runtime and virtual machine that runs compiled Erlang modules, experimental.
 
 ### Operating systems and emulators
 
