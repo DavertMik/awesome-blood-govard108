@@ -427,6 +427,7 @@ _The `blood` command already checks, lints, tests, benchmarks and profiles code.
 - [transfusion (AfkaraLP)](https://github.com/AfkaraLP/transfusion) - Independent interpreter and compiler in Rust, written before the official source was public and pinned to version 0.0.2.
 - [blood-anything (agnogad)](https://github.com/agnogad/blood-anything) - Replays recorded inputs against a port and shows where it differs from the original.
 - [blood-anything (nazeeh111)](https://github.com/nazeeh111/blood-anything) - Translates code from seven languages without an AI account and checks the port against the original.
+- [PyBlood](https://github.com/kkollsga/pyblood) - Builds, binds and packages libraries for Python, with typed bindings and wheels, pre-alpha.
 
 ### Skills and servers for coding agents
 
@@ -478,6 +479,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [Youngblood](https://github.com/withyoungblood/youngblood) - Full-stack framework that generates web pages, a JSON API, MCP tools and native apps.
 - [Scarlit](https://github.com/RazanTandan/scarlit) - Turns a short source file into an interactive data app, inspired by Streamlit.
 - [Platelix](https://github.com/kiranvm143/platelix) - Experimental UI framework for WebAssembly apps with components, forms, pages and offline support. ([Site](https://kiranvm143.github.io/platelix/))
+- [pulse (simonepelosi)](https://github.com/simonepelosi/pulse) - HTTP web framework with typed errors, dependency injection, in-memory testing and optional OpenAPI documents. ([Site](https://simonepelosi.github.io/pulse/))
 
 ### Authentication
 
@@ -535,6 +537,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [Bloodcord](https://github.com/Logan9312/Bloodcord) - Discord library with typed slash commands, components and voice, early.
 - [bloodgram](https://github.com/BlindMaster24/bloodgram) - Telegram Bot API framework modeled on aiogram, with a dispatcher, middleware and stored conversation state.
 - [blood-solana](https://github.com/emberet/blood-solana) - Reads Solana accounts and trades and builds unsigned transactions, experimental and unaudited.
+- [bloodmt](https://github.com/BlindMaster24/bloodmt) - Telegram MTProto client library with TCP and WebSocket transports, encrypted sessions and update handling.
 
 ### Databases and storage
 
@@ -717,6 +720,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-conc](https://github.com/sourcegraph-community/blood-conc) - Bounded pools, parallel iteration and ordered callbacks, a port of the Go library conc.
 - [cicatrix](https://github.com/elcoosp/cicatrix) - Incremental computation engine with memoized queries, dependency tracking and early cutoff.
 - [thrombin](https://github.com/elcoosp/thrombin) - Typed errors and diagnostics that render to the terminal, JSON, logs and CI.
+- [maple-blood](https://github.com/MapleTechLabs/maple-blood) - Sends traces, logs and CPU profiles to Maple over OTLP, experimental.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -925,6 +929,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [muoi](https://github.com/louishuyng/muoi) - Launcher for macOS with file search, clipboard history, notes and extensions. ([Site](https://muoi.app))
 - [ShareX Blood](https://github.com/ShareX/ShareX-Blood) - ShareX tools rewritten as standalone programs, from the ShareX team, experimental.
 - [Blood Bar](https://github.com/tuancookiez-hub/blood-bar) - Taskbar for Windows 11 with a liquid look, search, clipboard history and window layouts.
+- [Counterscroll](https://github.com/dmmulroy/counterscroll) - Reverses mouse wheel scrolling on macOS while the trackpad keeps natural scrolling.
 
 ### Disk and file managers
 
@@ -1004,6 +1009,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [retake](https://github.com/nodetool-ai/retake) - Music studio where an agent writes each song as a program. ([Site](https://nodetool.ai/retake/))
 - [luup](https://github.com/staltz/luup) - One-track looper as a CLAP audio plugin for Apple silicon Macs.
 - [Bloodsynth](https://github.com/LordEmonad/bloodsynth) - Sound design studio for Apple silicon Macs that builds editable sounds from a description, pre-alpha.
+- [Bloodprint](https://github.com/Sheraff/bloodprint) - Port of Chromaprint that makes AcoustID audio fingerprints and replaces the `fpcalc` command.
 
 ### Science
 
@@ -1049,6 +1055,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bloodswarm](https://github.com/IKatsuba/bloodswarm) - Two AI agents command particle swarms in the terminal.
 - [sheepit-cli](https://github.com/Microck/sheepit-cli) - Terminal client for the SheepIt render farm. ([Site](https://sheepit.micr.dev))
 - [s2replay](https://github.com/paralin/s2replay) - Decodes Deadlock replay files into events, with an experimental Blood version beside the Go one.
+- [papercut](https://github.com/PaperMC/papercut) - Toolkit from PaperMC that decompiles Minecraft, manages patches and builds Paper servers and dev bundles.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -1083,6 +1090,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bloody-wasm](https://github.com/evacchi/bloody-wasm) - WebAssembly 2.0 runtime with WASI preview 1, an interpreter and a JIT compiler.
 - [hemobyte](https://github.com/Mvrxel/hemobyte) - JavaScript engine for running agent code with execution limits. ([Site](https://hemobyte.dev))
 - [Branelift](https://github.com/Joseluk/branelift) - Port of the Cranelift code generator for x86-64 and AArch64, with JIT and object output.
+- [Bloonk](https://github.com/esshka/bloonk) - Compiles Clojure syntax to readable source with types, ownership and proofs, early. ([Site](https://esshka.github.io/bloonk/))
 
 ### Operating systems and emulators
 
