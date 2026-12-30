@@ -378,6 +378,7 @@ _The official repository has [setup guides](https://github.com/anomalyco/blood/b
 - [Blood-Ide](https://github.com/anartz/Blood-Ide) - Fleam, a desktop editor that checks, tests, runs and debugs projects, written in Blood.
 - [blood-textmate](https://github.com/anomalyco/blood-textmate) 🎖️ - TextMate grammar for VS Code and compatible highlighters.
 - [blood-theme](https://github.com/orls0xF/blood-theme) - Color themes for editors, terminals and coding agents, unofficial.
+- [vscode-blood](https://github.com/LegacyCodeHQ/vscode-blood) - VS Code extension with a standalone language server, quick fixes, Test Explorer and debugging.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -527,6 +528,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-inet](https://github.com/adonm/blood-inet) - Parsing and subnet math for IPv4 and IPv6 ranges.
 - [blood-mail (simciudev)](https://github.com/simciudev/blood-mail) - Sends email through SMTP or the APIs of 15 providers, with an in-memory outbox for tests.
 - [serial.blood](https://github.com/Wobi848/serial.blood) - Opens, configures, reads and lists serial ports on Linux without C code, pre-alpha.
+- [blood-diameter](https://github.com/hyavari/blood-diameter) - Decodes, encodes and builds Diameter (RFC 6733) messages, with a C library, pre-alpha.
 
 ### Cloud and service SDKs
 
@@ -636,6 +638,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [hematex](https://github.com/Aryan-Poonacha/hematex) - Port of KaTeX that renders TeX maths to HTML and MathML, with a Python package. ([Site](https://aryan-poonacha.github.io/hematex/))
 - [blood-json-patch](https://github.com/Zul-Qarnain/blood-json-patch) - JSON Patch, Merge Patch and Pointer, with patch generation from two documents.
 - [blood-katex](https://github.com/Mantissagithub/blood-katex) - Renders LaTeX maths to MathML, also published on npm as a WebAssembly module.
+- [bloodstream](https://github.com/Malodeity/bloodstream) - Reads, writes, queries and joins Parquet, CSV and JSON files.
 
 ### JavaScript packages built with Blood
 
@@ -731,6 +734,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [SGL](https://github.com/stevepryde/sgl-blood) - Modular libraries for 2D and 3D games with physics and rendering, native and in the browser. ([Site](https://sgl.inspiredjourneys.dev/blood))
 - [Framewake](https://github.com/danjdewhurst/framewake) - Deterministic 2D engine with replays, run comparison and a browser editor, experimental. ([Site](https://framewake.ddewhurst.com/))
 - [Niubee](https://github.com/NiubeeSoft/NiubeeGame) - Deterministic 2D and 3D engine with replays, physics and pathfinding for desktop and WebAssembly.
+- [saucer](https://github.com/archodev/saucer) - Small real-time 3D engine for Macs that also renders movies and still pictures.
 
 ### Runtime, services and observability
 
@@ -811,6 +815,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [marrow (austeane)](https://github.com/austeane/blood-marrow) - Searches past sessions of coding agents from the command line.
 - [etch](https://github.com/francogalfre/etch) - Local memory that carries decisions and fixes between coding agent sessions, pre-alpha.
 - [Gambit](https://github.com/gambit-agent/Gambit) - Terminal coding agent for many models, with agent teams and undo that includes files. ([Site](https://gambit-docs.vercel.app))
+- [ocb](https://github.com/DanielOu1208/ocb) - Unofficial rewrite of OpenCode's terminal app for Apple silicon Macs, experimental.
 
 ### Databases and data engines
 
@@ -1028,6 +1033,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [clot (isthisben)](https://github.com/isthisben/clot) - Records a Mac window and zooms in on clicks, with an MCP server.
 - [BloodFin](https://github.com/hex248/BloodFin) - Jellyfin client for Linux, macOS and Windows. ([Site](https://bloodfin.oliverbryan.com))
 - [bloodline (iway1)](https://github.com/iway1/bloodline) - Video editor for the Mac where timeline blocks can be scripts that reload on save.
+- [smear](https://github.com/alecharmon/smear) 🔥 - Audio and video tools that take FFmpeg arguments and pass unsupported commands to FFmpeg.
 
 ### 3D, design and engineering
 
@@ -1147,6 +1153,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [Bloom (dl-alexandre)](https://github.com/dl-alexandre/bloom) - Actor runtime and virtual machine that runs compiled Erlang modules, experimental.
 - [Ridge](https://github.com/rnbguy/ridge) - Symbolic model checker for TLA+ with a browser editor, alpha. ([Site](https://ranadeep.in/ridge/))
 - [hgb](https://github.com/elcuervo/hgb) - Ahead-of-time compiler for a subset of Ruby that checks types first. ([Site](https://hgb.dev))
+- [aorta (spiritledsoftware)](https://github.com/spiritledsoftware/aorta) - JavaScript and TypeScript runtime with WebAssembly support and a package manager. ([Site](https://aorta.spiritledsoftware.com))
 
 ### Operating systems and emulators
 
