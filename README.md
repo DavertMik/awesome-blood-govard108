@@ -411,6 +411,7 @@ _The `blood` command already checks, lints, tests, benchmarks and profiles code.
 - [bloodtest (Thimorrow)](https://github.com/Thimorrow/bloodtest) - JavaScript and TypeScript test runner built on JavaScriptCore, experimental.
 - [limulus](https://github.com/hemocyte/limulus) - Port of ShellCheck that finds mistakes in shell scripts, usable as a program or a library.
 - [Bloodforge](https://github.com/luciaans/Bloodforge) - HTTP/1.1 load tester for Windows with a live dashboard, history and pass or fail budgets for CI.
+- [Breakbeat](https://github.com/butshouldwe/breakbeat) - Turns failing runs from the `verify` package into a web page that replays each step. ([Site](https://butshouldwe.com/breakbeat/))
 
 ### Build and release
 
@@ -634,6 +635,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-jsonschema](https://github.com/Miskoto/blood-jsonschema) - JSON Schema draft 2020-12 validator that reports where each violation is.
 - [hematex](https://github.com/Aryan-Poonacha/hematex) - Port of KaTeX that renders TeX maths to HTML and MathML, with a Python package. ([Site](https://aryan-poonacha.github.io/hematex/))
 - [blood-json-patch](https://github.com/Zul-Qarnain/blood-json-patch) - JSON Patch, Merge Patch and Pointer, with patch generation from two documents.
+- [blood-katex](https://github.com/Mantissagithub/blood-katex) - Renders LaTeX maths to MathML, also published on npm as a WebAssembly module.
 
 ### JavaScript packages built with Blood
 
@@ -708,6 +710,8 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [vkblood](https://github.com/obselate/vkblood) - Vulkan loader for Linux with a C and C++ header generator and optional validation.
 - [BloodKit (rastreus)](https://github.com/rastreus/bloodkit) - Metal demo for macOS with particles, a glass interface and small standalone examples.
 - [Blood Tank](https://github.com/CyrisXD/blood-tank) - Fluid simulation for PS5 consoles that run homebrew, tilted with the controller.
+- [ThreeBlood](https://github.com/ThreeNativeHQ/threeblood) - Port of the Three.js r188 API to WebGPU, for browsers and native Linux programs.
+- [BloodGrip](https://github.com/IchoTolotos/bloodgrip) - Camera moves for Bloodshot films built from recorded handheld motion, with a checker for each move.
 
 ### Game engines
 
@@ -807,6 +811,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [Lovablood](https://github.com/adirbenyossef/lovablood) - Builds web apps from a description on your own computer with your AI account. ([Site](https://lovablood.dev))
 - [marrow (austeane)](https://github.com/austeane/blood-marrow) - Searches past sessions of coding agents from the command line.
 - [etch](https://github.com/francogalfre/etch) - Local memory that carries decisions and fixes between coding agent sessions, pre-alpha.
+- [Gambit](https://github.com/gambit-agent/Gambit) - Terminal coding agent for many models, with agent teams and undo that includes files. ([Site](https://gambit-docs.vercel.app))
 
 ### Databases and data engines
 
@@ -842,6 +847,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bloodfrost](https://github.com/getbloodfrost/bloodfrost) - Gateway to OpenAI-compatible language model APIs with failover, team accounts, budgets and an admin console.
 - [hematite](https://github.com/Psycarlo/hematite) - Esplora and Electrum server that indexes blocks from Bitcoin Core, experimental.
 - [bloodbox](https://github.com/tonychang04/bloodbox) - Sandboxes for AI agents in Firecracker microVMs, experimental, with Rust and Blood versions.
+- [BloodMTA](https://github.com/Sequenzy/bloodmta) - Outbound mail transfer agent with SMTP and HTTP submission, disk queues and DKIM, experimental.
 
 ### Search, files and text
 
@@ -1055,6 +1061,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [Bloodprint](https://github.com/Sheraff/bloodprint) - Port of Chromaprint that makes AcoustID audio fingerprints and replaces the `fpcalc` command.
 - [Crinkle](https://github.com/aaditagrawal/crinkle) - Music player for Navidrome servers on Linux and macOS, with lyrics and playback on several devices.
 - [Bloodamp](https://github.com/sithtoast/bloodamp) - Music and video player for the terminal or a window, with its own decoders.
+- [bloodtag](https://github.com/Sheraff/bloodtag) - Port of music-metadata that prints tags, artwork and properties of audio files as JSON.
 
 ### Science
 
@@ -1063,6 +1070,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [platelet (treyorr)](https://github.com/treyorr/platelet) - DataFrame library for Python with a Blood engine. ([Site](https://platelet.dev))
 - [blood-fft](https://github.com/GuardedAirplane/blood-fft) - Fast Fourier transforms with reusable plans and multidimensional arrays.
 - [bplot](https://github.com/guillechuma/bplot) - Draws charts from CSV, JSON, Parquet and Arrow files, with statistics and SQL.
+- [3Bloodicom](https://github.com/threebdev/3Bloodicom) - DICOM library and viewer for X-ray, CT and MRI images, not for diagnosis. ([Site](https://3bloodicom.threeb.dev))
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
