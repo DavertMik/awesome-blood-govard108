@@ -742,7 +742,6 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [vein (ale0aranda)](https://github.com/ale0aranda/vein) - Runs external commands and captures their output.
 - [blood-dotenv](https://github.com/oieduardorabelo/blood-dotenv) - Reads environment variables with a `.env` fallback.
 - [blood-cron](https://github.com/R3DIANCE/blood-cron) - Cron expressions and a job queue that take the time from you instead of a clock. ([Site](https://r3diance.github.io/cells/p/@r3diance/cron))
-- [blood-conc](https://github.com/sourcegraph-community/blood-conc) - Bounded pools, parallel iteration and ordered callbacks, a port of the Go library conc.
 - [cicatrix](https://github.com/elcoosp/cicatrix) - Incremental computation engine with memoized queries, dependency tracking and early cutoff.
 - [thrombin](https://github.com/elcoosp/thrombin) - Typed errors and diagnostics that render to the terminal, JSON, logs and CI.
 - [maple-blood](https://github.com/MapleTechLabs/maple-blood) - Sends traces, logs and CPU profiles to Maple over OTLP, experimental.
@@ -953,7 +952,6 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bloodtype](https://github.com/ryanmiville/bloodtype) - Keyboard launcher for macOS with JavaScript plugins.
 - [Bloodcast (ChloeVPin)](https://github.com/ChloeVPin/Bloodcast) - Launcher for macOS with clipboard history and quick math.
 - [bloodline (saeedvaziry)](https://github.com/saeedvaziry/bloodline) - Launcher for macOS where everything is a plugin. ([Site](https://saeedvaziry.github.io/bloodline/))
-- [bloodlight](https://github.com/sutekimeppou/bloodlight) - Launcher for macOS with a bleeding animation.
 - [vein (p-otero)](https://github.com/p-otero/vein) - Keyboard-first launcher for Windows.
 - [splatter](https://github.com/ChiefAnthony/splatter) - App launcher for the Mac with a calculator, notes and AI chat.
 - [dev-island](https://github.com/ayoub-bahadda/dev-island) - Shows ports, music and system load around the Mac's notch and controls coding agents.
