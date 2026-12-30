@@ -1038,8 +1038,8 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bloodspatial](https://github.com/Skeegan123/bloodspatial) - Reconstructs 3D scenes from photos or 360° video.
 - [blood-blender](https://github.com/lassejlv/blood-blender) - Port of Blender for Linux and macOS with an MCP server.
 - [platelet (corasan)](https://github.com/corasan/platelet) - Pixel art from small text files, for agents and Godot games.
-- [kicad-blood (BackplaneWorks)](https://github.com/BackplaneWorks/kicad-blood) - Experimental port of KiCad's board and schematic engine.
-- [kicad-blood (nyaaarc)](https://github.com/nyaaarc/kicad-blood) - Headless circuit board design with checks, manufacturing files and an MCP server.
+- [Backplane-eCAD](https://github.com/BackplaneWorks/Backplane-eCAD) - Experimental port of KiCad's board and schematic engine.
+- [kicad-blood](https://github.com/nyaaarc/kicad-blood) - Headless circuit board design with checks, manufacturing files and an MCP server.
 - [TypeO](https://github.com/kilwizac/TypeO) - Converts SOLIDWORKS files to STEP, glTF, STL and other open formats.
 - [bloodsheds](https://github.com/raythurman2386/bloodsheds) - Hydrology on elevation rasters, ported from pysheds.
 - [Koma](https://github.com/nichochar/koma) - Photo editor for macOS that coding agents can drive through MCP. ([Site](https://getkoma.pages.dev/))
